@@ -32,7 +32,7 @@ from text_protection import identify_protected_words
 
 
 OLLAMA_API = "http://localhost:11434/api/generate"
-MODEL = "normistral-spell"
+MODEL = "normistral-spell-v2"
 
 # Human-readable labels for test categories
 CATEGORY_LABELS = OrderedDict([
