@@ -1,0 +1,2016 @@
+{
+  "metadata": {
+    "generated": "2026-05-11 10:43",
+    "seed": 12345,
+    "source_sentences": 50000,
+    "total_tests": 450
+  },
+  "tests": {
+    "double_consonant_drop": [
+      {
+        "clean": "Haakon Nyhuus, som var sjefsbibliotekar fra 1898 til 1913, moderniserte driften etter amerikanske forbilder, og Deichmanske bibliotek ble ledende i Norden.",
+        "corrupted": "Haakon Nyhuus, som var sjefsbibliotekar fra 1898 til 1913, moderniserte driften eter amerikanske forbilder, og Deichmanske bibliotek ble ledende i Norden."
+      },
+      {
+        "clean": "Samtidig pågikk det stort anleggsarbeid i Sunndal med kraftverk og aluminiumsfabrikk, dette arbeidet sysselsatte opp mot 2000 personer omkring 1950.",
+        "corrupted": "Samtidig pågikk det stort anleggsarbeid i Sunndal med kraftverk og aluminiumsfabrikk, dette arbeidet sysselsatte op mot 2000 personer omkring 1950."
+      },
+      {
+        "clean": "Sosialistisk Folkeparti var i radikal opposisjon til den norske utenrikspolitikken, særlig i spørsmål som Vietnamkrigen, NATO-medlemskap og de tette båndene til USA.",
+        "corrupted": "Sosialistisk Folkeparti var i radikal opposisjon til den norske utenrikspolitikken, særlig i spørsmål som Vietnamkrigen, NATO-medlemskap og de tete båndene til USA."
+      },
+      {
+        "clean": "Parlamentet dannes fra et National Assembly, som består av 300 medlemmer. 81 av dem nomineres av ulike interessegrupper, som kvinner og Ugandas forsvar.",
+        "corrupted": "Parlamentet dannes fra et National Assembly, som består av 300 medlemmer. 81 av dem nomineres av ulike interessegruper, som kvinner og Ugandas forsvar."
+      },
+      {
+        "clean": "Michaels ortodokse menighet hadde 202 medlemmer i 2015, og er en etiopisk-ortodoks menighet.",
+        "corrupted": "Michaels ortodokse menighet hade 202 medlemmer i 2015, og er en etiopisk-ortodoks menighet."
+      },
+      {
+        "clean": "I 2022 gikk delfinalene uten publikum, mens finalen hadde 500 publikummere.",
+        "corrupted": "I 2022 gikk delfinalene uten publikum, mens finalen hadde 500 publikumere."
+      },
+      {
+        "clean": "Magnetbåndet hadde allerede vært i bruk som analogt lagringsmedium, i 1951 ble det tatt i bruk for å lagre digitale data.",
+        "corrupted": "Magnetbåndet hadde alerede vært i bruk som analogt lagringsmedium, i 1951 ble det tatt i bruk for å lagre digitale data."
+      },
+      {
+        "clean": "Jewrovision Song Contest – arrangert årlig siden 2004, for artister fra det jødiske fellesskapet i Tyskland mellom 8 og 18 år.",
+        "corrupted": "Jewrovision Song Contest – arrangert årlig siden 2004, for artister fra det jødiske felesskapet i Tyskland mellom 8 og 18 år."
+      },
+      {
+        "clean": "Navnet var brukt om hele kyststrekningen fra Stad nesten til Namdalen i tidlig middelalder, men kan være så mye som 2000 år gammelt.",
+        "corrupted": "Navnet var brukt om hele kyststrekningen fra Stad nesten til Namdalen i tidlig midelalder, men kan være så mye som 2000 år gammelt."
+      },
+      {
+        "clean": "Free Software Foundation Free Software Foundation (FSF) ble opprettet i 1984 av Stallman som et styringsorgan for finansiering og utvikling av fri programvare.",
+        "corrupted": "Free Software Foundation Free Software Foundation (FSF) ble oppretet i 1984 av Stallman som et styringsorgan for finansiering og utvikling av fri programvare."
+      },
+      {
+        "clean": "Bøkene beskriver dommertiden, opprettelsen av det israelittiske monarki, delingen i to kongeriker og profeter som, på Guds vegne, advarer og dømmer kongene og folket i Israel.",
+        "corrupted": "Bøkene beskriver dommertiden, oprettelsen av det israelittiske monarki, delingen i to kongeriker og profeter som, på Guds vegne, advarer og dømmer kongene og folket i Israel."
+      },
+      {
+        "clean": "Gårdsnavnet Børve i Hardanger har trolig samme opphav og Børve ble tidligere skrevet Berven.",
+        "corrupted": "Gårdsnavnet Børve i Hardanger har trolig same opphav og Børve ble tidligere skrevet Berven."
+      },
+      {
+        "clean": "Med den første plata Vømmøl'n fulgte et 24-siders hefte i A4-format med tekst, bilder, tegninger og kart.",
+        "corrupted": "Med den første plata Vømøl'n fulgte et 24-siders hefte i A4-format med tekst, bilder, tegninger og kart."
+      },
+      {
+        "clean": "Begge fikk noe skolegang, motsatt broren Peder som ble hentet ut av skolen for å hjelpe foreldrene; og Sophie (død i 1890) fikk utdanne seg til lærer, betalt av morbror Hans.",
+        "corrupted": "Begge fikk noe skolegang, motsatt broren Peder som ble hentet ut av skolen for å hjelpe foreldrene; og Sophie (død i 1890) fik utdanne seg til lærer, betalt av morbror Hans."
+      },
+      {
+        "clean": "Partiet begynte uten standpunkt i slutten av 1980-årene, Carl I.",
+        "corrupted": "Partiet begynte uten standpunkt i sluten av 1980-årene, Carl I."
+      },
+      {
+        "clean": "Inntil dissenterloven ble vedtatt i 1845 var det forbudt for nordmenn å melde seg ut av statskirken og ikke-kristne trossamfunn fikk ikke lov til å organisere seg før i 1891.",
+        "corrupted": "Inntil dissenterloven ble vedtat i 1845 var det forbudt for nordmenn å melde seg ut av statskirken og ikke-kristne trossamfunn fikk ikke lov til å organisere seg før i 1891."
+      },
+      {
+        "clean": "Imidlertid har denne kostbare metoden for å designe spesialtilpassede CPU-er for en bestemt oppgave i stor grad banet vei for utviklingen av masseproduserte prosessorer som er laget for ett eller flere formål.",
+        "corrupted": "Imidlertid har denne kostbare metoden for å designe spesialtilpassede CPU-er for en bestemt oppgave i stor grad banet vei for utviklingen av masseproduserte prosessorer som er laget for et eller flere formål."
+      },
+      {
+        "clean": "I henhold til regjeringens definisjon hadde kommunen med dette full barnehagedekning, det vil si at alle de som søkte ved hovedopptaket, fikk barnehageplass.",
+        "corrupted": "I henhold til regjeringens definisjon hade kommunen med dette full barnehagedekning, det vil si at alle de som søkte ved hovedopptaket, fikk barnehageplass."
+      },
+      {
+        "clean": "På turneen hadde de også med seg Pat Smear, fra punkbandet The Germs, som andregitarist.",
+        "corrupted": "På turneen hade de også med seg Pat Smear, fra punkbandet The Germs, som andregitarist."
+      },
+      {
+        "clean": "Ballen er ofte oransje for å kunne ses bedre, og er ofte laget i lær med godt grep.",
+        "corrupted": "Balen er ofte oransje for å kunne ses bedre, og er ofte laget i lær med godt grep."
+      },
+      {
+        "clean": "Kondomet fanger opp sædcellene før de kommer inn i skjeden.",
+        "corrupted": "Kondomet fanger opp sædcellene før de kommer in i skjeden."
+      },
+      {
+        "clean": "Trekk ved myter fra den europeiske kulturkrets Gresk mytologi deler med de eldre og svært gamle mytologiene i Mesopotamia og Babylonia en sterk opptatthet med forholdet mellom liv og død.",
+        "corrupted": "Trekk ved myter fra den europeiske kulturkrets Gresk mytologi deler med de eldre og svært gamle mytologiene i Mesopotamia og Babylonia en sterk opptathet med forholdet mellom liv og død."
+      },
+      {
+        "clean": "Kirken har ca. 500 sitteplasser.",
+        "corrupted": "Kirken har ca. 500 sitteplaser."
+      },
+      {
+        "clean": "På litauisk er litas et entallsord, og får endingen -ai i flertall – litai.",
+        "corrupted": "På litauisk er litas et entallsord, og får endingen -ai i flertal – litai."
+      },
+      {
+        "clean": "Det faller mest nedbør i ytre strøk med 1200–2500 mm i gjennomsnitt, mens det i indre strøk ligger rundt 1000 mm eller lavere.",
+        "corrupted": "Det faller mest nedbør i ytre strøk med 1200–2500 mm i gjennomsnitt, mens det i indre strøk liger rundt 1000 mm eller lavere."
+      },
+      {
+        "clean": "På 1130-tallet brøt det ut borgerkrig.",
+        "corrupted": "På 1130-talet brøt det ut borgerkrig."
+      },
+      {
+        "clean": "Butterfly: 50, 100 og 200 yards/meter.",
+        "corrupted": "Buterfly: 50, 100 og 200 yards/meter."
+      },
+      {
+        "clean": "Det skjer faseoverganger i silikater i mantelen ved 440 km og 670 km dybde, og dette øker trykkbølgers hastighet når de sendes gjennom jorden.",
+        "corrupted": "Det skjer faseoverganger i silikater i mantelen ved 440 km og 670 km dybde, og dete øker trykkbølgers hastighet når de sendes gjennom jorden."
+      },
+      {
+        "clean": "Hans personlige motto var: pauca sed matura (få, men modne).",
+        "corrupted": "Hans personlige moto var: pauca sed matura (få, men modne)."
+      },
+      {
+        "clean": "Blant annet i München-årene fremsto som han som underlig person som ga inntrykk av å være sosialt dysfunksjonell.",
+        "corrupted": "Blant annet i München-årene fremsto som han som underlig person som ga inntrykk av å være sosialt dysfunksjonel."
+      }
+    ],
+    "double_consonant_add": [
+      {
+        "clean": "Trondheim er et knutepunkt for jernbanen i Norge; her møtes Dovrebanen sørfra med Meråkerbanen og Nordlandsbanen nordover.",
+        "corrupted": "Trondheim er et knutepunkt for jernbanen i Norge; her møtes Dovrebbanen sørfra med Meråkerbanen og Nordlandsbanen nordover."
+      },
+      {
+        "clean": "De største selskapene er IT-bedrifter som Telenor og Cisco Systems (tidligere Tandberg).",
+        "corrupted": "De største selskapene er IT-bedrifter som Telenor og Cisco Systems (tidliggere Tandberg)."
+      },
+      {
+        "clean": "Demografi Folketallet i Etiopia er raskt økende, og ventes å passere 100 millioner innbyggere om kort tid.",
+        "corrupted": "Demografi Folkettallet i Etiopia er raskt økende, og ventes å passere 100 millioner innbyggere om kort tid."
+      },
+      {
+        "clean": "I 1848 utgav Aasen boken Det norske Folkesprogs Grammatikk.",
+        "corrupted": "I 1848 utgav Aassen boken Det norske Folkesprogs Grammatikk."
+      },
+      {
+        "clean": "De er tradisjonelt nomader, snakker oromo, og er stort sett bosatt i Oromiaprovinsen.",
+        "corrupted": "De er tradisjonelt nomader, snakker oromo, og er stort sett bosatt i Oromiaprovvinsen."
+      },
+      {
+        "clean": "En del tutsier regner seg for å være jøder som er etterkommere av migranter fra Kongedømmet Kusj (dagens Etiopia).",
+        "corrupted": "En del tutsier regner seg for å være jøder som er etterkommere av migranter fra Kongedømmet Kusj (daggens Etiopia)."
+      },
+      {
+        "clean": "Hver av de to nye dobbelttrådene består av en streng fra originalen, og en nylig syntetisert streng.",
+        "corrupted": "Hver av de to nye dobbelttrådene består av en streng fra originalen, og en nylig syntetissert streng."
+      },
+      {
+        "clean": "Breen sliper overflaten og plukker med seg store og små stein og steinblokker som fryser fast på undersiden.",
+        "corrupted": "Breen sliper overflaten og plukker med seg store og små stein og steinblokker som fryser fast på undersidden."
+      },
+      {
+        "clean": "Det tilsvarende verket for planter er Linnés bok Species plantarum fra 1753.",
+        "corrupted": "Det tilsvarende verket for planter er Linnés bok Species plantarrum fra 1753."
+      },
+      {
+        "clean": "Bøkene inneholder 613 mitzvot eller bud fra Gud, noe som danner basis for den religiøse jødiske loven (Halakha).",
+        "corrupted": "Bøkene inneholder 613 mitzvot eller bud fra Gud, noe som danner basis for den religiøse jødiske loven (Hallakha)."
+      },
+      {
+        "clean": "Sogn og Fjordane som også er navnet på gamle fogderier.",
+        "corrupted": "Sogn og Fjordane som også er navnet på gamle fogderrier."
+      },
+      {
+        "clean": "Utmerkelser Enger ble tildelt Trollkjerringprisen i 1999.",
+        "corrupted": "Utmerkelser Enger ble tildelt Trollkjerringprissen i 1999."
+      },
+      {
+        "clean": "Ved Kongsberg har forekomst av sølv gitt grunnlag for langvarig gruvedrift.",
+        "corrupted": "Ved Kongsberg har forekomst av sølv gitt grunnlag for langvarrig gruvedrift."
+      },
+      {
+        "clean": "Massakren ved Ardentinerhulene Det var under denne tyske okkupasjonen at en gruppe italienske partisaner aksjonerte mot tyskerne en marsdag i 1944. 33 tyske soldater ble drept.",
+        "corrupted": "Massakren ved Ardentinerhulene Det var under denne tyske okkupasjonen at en gruppe italienske partisaner aksjonerte mot tyskerne en marsdag i 1944. 33 tyske soldatter ble drept."
+      },
+      {
+        "clean": "Finland har tatt medalje i fem av de sju siste OL, men aldri klart å vinne gull.",
+        "corrupted": "Finland har tatt meddalje i fem av de sju siste OL, men aldri klart å vinne gull."
+      },
+      {
+        "clean": "Massive hovedseriestjerner kan ha en overflatetemperatur på Kelvin.",
+        "corrupted": "Massive hovedserriestjerner kan ha en overflatetemperatur på Kelvin."
+      },
+      {
+        "clean": "Styringsenheten til platelageret kan da velge hvor den vil hente informasjonen, fra flashminnet eller fra platelageret.",
+        "corrupted": "Styringsenheten til platelageret kan da velge hvor den vil hente informasjonnen, fra flashminnet eller fra platelageret."
+      },
+      {
+        "clean": "Dersom originalsignalet er svakt vil en forsterker få lite å jobbe med, og å skru opp volumet vil samtidig skru opp susing som alltid følger med et elektrisk signal.",
+        "corrupted": "Dersom originalsignalet er svakt vil en forsterker få lite å jobbe med, og å skru opp volumet vil samtidig skru opp sussing som alltid følger med et elektrisk signal."
+      },
+      {
+        "clean": "Bodø bystyre 2015-2019 Etter kommune- og fylkestingsvalget i 2015 ble Høyre, som fra før av hadde byens ordfører i Ole Henrik Hjartøy, største parti med 13 mandater.",
+        "corrupted": "Bodø bystyrre 2015-2019 Etter kommune- og fylkestingsvalget i 2015 ble Høyre, som fra før av hadde byens ordfører i Ole Henrik Hjartøy, største parti med 13 mandater."
+      },
+      {
+        "clean": "Parallellpostulatet Euklids fire første postulater ble lenge betraktet som selvinnlysende.",
+        "corrupted": "Parallellpostulatet Euklids firre første postulater ble lenge betraktet som selvinnlysende."
+      },
+      {
+        "clean": "Til slutt kommer de ytre lagene av solen til å støtes bort, og det som gjenstår av solen, er en hvit dverg, et objekt med ekstrem tetthet der halvparten av solens masse er igjen, men objektet bare er like stort som jorden.",
+        "corrupted": "Til slutt kommer de ytre lagene av solen til å støtes bort, og det som gjenstår av sollen, er en hvit dverg, et objekt med ekstrem tetthet der halvparten av solens masse er igjen, men objektet bare er like stort som jorden."
+      },
+      {
+        "clean": "Gjennom en vitenskapelig karriere som omfatter mer enn 70 års forskning, ga han mange viktige bidrag til forskjellige deler av matematikkfaget.",
+        "corrupted": "Gjennom en vitenskapelig karriere som omfatter mer enn 70 års forskning, ga han mange viktige bidrag til forskjelligge deler av matematikkfaget."
+      },
+      {
+        "clean": "Arealmessig er de største kommuner København og Lyngby-Taarbæk, mens de minste er Frederiksberg og Vallensbæk.",
+        "corrupted": "Arrealmessig er de største kommuner København og Lyngby-Taarbæk, mens de minste er Frederiksberg og Vallensbæk."
+      },
+      {
+        "clean": "Stålstrengsgitaren brukes mye som akkompagnement til ulike typer popmusikk, country (westerngitar), folkemusikk og visesang.",
+        "corrupted": "Stålstrengsgitaren brukkes mye som akkompagnement til ulike typer popmusikk, country (westerngitar), folkemusikk og visesang."
+      },
+      {
+        "clean": "Han har en tvillingbror, Helge, som også har vært aktiv i politikken, blant annet som kommunerepresentant i Lier.",
+        "corrupted": "Han har en tvillingbror, Helge, som også har vært aktiv i pollitikken, blant annet som kommunerepresentant i Lier."
+      },
+      {
+        "clean": "I islandske og norske middelalderhåndskrifter finnes formene Norveg(h)r og Noreg(h)r.",
+        "corrupted": "I islandske og norske middelalderhåndskrifter finnes formene Norveg(h)r og Norreg(h)r."
+      },
+      {
+        "clean": "I antikkens Roma var det tre templer for Febris, det ene mellom Palatinhøyden og sumpen Velabrum ned mot Tiberen, der faren for malaria-smitte var overhengende.",
+        "corrupted": "I antikkens Roma var det tre templer for Febris, det ene mellom Palatinhøyden og sumpen Velabrum ned mot Tiberen, der faren for malarria-smitte var overhengende."
+      },
+      {
+        "clean": "Republikken Elfenbenskysten (fransk: République de Côte d'Ivoire) er et land i Afrika ved Guineabukta, som grenser til Liberia, Guinea, Mali, Burkina Faso og Ghana.",
+        "corrupted": "Republikken Elfenbenskysten (fransk: République de Côte d'Ivoire) er et land i Afrika ved Guineabukta, som grenser til Liberia, Guinea, Malli, Burkina Faso og Ghana."
+      },
+      {
+        "clean": "Han utdannet seg til lærer ved Lærerhøgskolen i Tromsø (2001–2005) og startet å jobbe som lærer på Harstad ungdomsskole i fagene norsk, engelsk, samfunnsfag, religion og musikk.",
+        "corrupted": "Han utdannet seg til lærer ved Lærerhøgskollen i Tromsø (2001–2005) og startet å jobbe som lærer på Harstad ungdomsskole i fagene norsk, engelsk, samfunnsfag, religion og musikk."
+      },
+      {
+        "clean": "I Romsdal er Otrøya og Gossa store øyer, mens Smøla er fylkets største øy.",
+        "corrupted": "I Romsdal er Otrøya og Gossa store øyer, mens Smølla er fylkets største øy."
+      }
+    ],
+    "vowel_swap": [
+      {
+        "clean": "Det er uklart om bosetningsutvidelsen i romertid, folkevandringstid og jernalder skyldes innvandring eller indre utvikling og folkevekst.",
+        "corrupted": "Det er uklart om bosetningsutvidelsen i romertid, folkevandringstid og jernalder skyldes innvandring eller indre utvykling og folkevekst."
+      },
+      {
+        "clean": "I varierende grad brukes også engelsk i rettsvesen, administrasjon og høyere utdanning.",
+        "corrupted": "I varierende grad brukes ugså engelsk i rettsvesen, administrasjon og høyere utdanning."
+      },
+      {
+        "clean": "I skogsregionen finner vi flere typer pungdyr og en liten hjort kjent som pudu.",
+        "corrupted": "I skogsregionen finnær vi flere typer pungdyr og en liten hjort kjent som pudu."
+      },
+      {
+        "clean": "Andre runde ble ikke gjennomført og krangel om resultatet medførte en oppblussing av borgerkrigen.",
+        "corrupted": "Andre runde ble ikke gjennomført og krangel om resultatet medforte en oppblussing av borgerkrigen."
+      },
+      {
+        "clean": "Man trodde at tuberkulosesyke som var kunstnere, ble ansporet i sin kreativitet, og at de syke rett før de døde, fikk et siste energikick som gjorde kvinner vakrere og menn mer kreative.",
+        "corrupted": "Man trodde at tuberkulosesyke sum var kunstnere, ble ansporet i sin kreativitet, og at de syke rett før de døde, fikk et siste energikick som gjorde kvinner vakrere og menn mer kreative."
+      },
+      {
+        "clean": "Siden borgerkrigen tok slutt i 2002 har Angola opplevd en investeringsboom.",
+        "corrupted": "Siden borgerkrigen tok slutt i 2002 har Angola opplevd en investeringsboøm."
+      },
+      {
+        "clean": "I september 1915 fødte Rachele parets andre sønn, Vittorio.",
+        "corrupted": "I september 1915 fodte Rachele parets andre sønn, Vittorio."
+      },
+      {
+        "clean": "Man tror at bosetningen her var permanent.",
+        "corrupted": "Man tror at bosetningen her var pærmanent."
+      },
+      {
+        "clean": "Verdens største katolske land er Brasil.",
+        "corrupted": "Verdens største katolske land er Brasyl."
+      },
+      {
+        "clean": "White, Michael (2002) Isaac Newton: den siste trollmannen.",
+        "corrupted": "Whyte, Michael (2002) Isaac Newton: den siste trollmannen."
+      },
+      {
+        "clean": "Bergen er også utgangspunkt for Hurtigruten og for ferjer til Hirtshals i Danmark med Fjordline.",
+        "corrupted": "Bergen er også utgangspunkt for Hurtigruten og for ferjer til Hyrtshals i Danmark med Fjordline."
+      },
+      {
+        "clean": "To nye og lovende inntektskilder er industriene film og vin.",
+        "corrupted": "To nye og lovende inntektskilder er industreine film og vin."
+      },
+      {
+        "clean": "I 1945 var Laos uavhengig, men kom raskt tilbake under fransk kolonistyre.",
+        "corrupted": "I 1945 var Laos uavhengig, men kum raskt tilbake under fransk kolonistyre."
+      },
+      {
+        "clean": "Det finnes to hovedtyper av tilkopling mellom flaskekran og pusteventil.",
+        "corrupted": "Det finnes to hovedtyper av tilkopling mellum flaskekran og pusteventil."
+      },
+      {
+        "clean": "Boken er en moralpsykologisk redegjørelse for årsaken til at vi i det store og hele handler etisk riktig.",
+        "corrupted": "Boken er en moralpsykologisk rædegjørelse for årsaken til at vi i det store og hele handler etisk riktig."
+      },
+      {
+        "clean": "Landets offisielle språk er fransk, kikongo og lingala.",
+        "corrupted": "Landæts offisielle språk er fransk, kikongo og lingala."
+      },
+      {
+        "clean": "Det finnes pr. 2014 23 land som preger mynter.",
+        "corrupted": "Det finnes pr. 2014 23 land som preger minter."
+      },
+      {
+        "clean": "En vanlig drikk i Etiopia er tej, som blir laget av honning og vann.",
+        "corrupted": "En vanlig drikk i Etiopia er tej, som blir lagæt av honning og vann."
+      },
+      {
+        "clean": "Andre verdenskrig Ved siden av utryddelsen av jødene hadde Hitler ett eneste ytterligere mål: Å etablere Tyskland som verdensmakt.",
+        "corrupted": "Andre verdenskrig Ved siden av utryddelsen av jødene hadde Hitler ett eneste yttærligere mål: Å etablere Tyskland som verdensmakt."
+      },
+      {
+        "clean": "Denne sangen toppet spillelistene på radiokanaler verden rundt.",
+        "corrupted": "Denne sangen toppet spillelistene på radiøkanaler verden rundt."
+      },
+      {
+        "clean": "I Kielfreden i 1814 ble Norge avstått til kongen av Sverige.",
+        "corrupted": "I Kielfreden i 1814 ble Norgæ avstått til kongen av Sverige."
+      },
+      {
+        "clean": "Klassisk stil foregår i en preparert løype som har to parallelle spor, ett for hver ski.",
+        "corrupted": "Klassisk styl foregår i en preparert løype som har to parallelle spor, ett for hver ski."
+      },
+      {
+        "clean": "I 1985 ble hun innvalgt på Stortinget fra Akershus, og ble gjenvalgt inntil hun frasa seg gjenvalg i 2001.",
+        "corrupted": "I 1985 ble hon innvalgt på Stortinget fra Akershus, og ble gjenvalgt inntil hun frasa seg gjenvalg i 2001."
+      },
+      {
+        "clean": "Denne situasjonen fortsatte gjennom 1700- og 1800-tallet, inkludert i verkene til Michael William Balfe, og operaene til de store italienske komponistene, så vel som Mozart, Beethoven og Meyerbeer, fortsatte å dominere den musikalske scenen i England.",
+        "corrupted": "Denne situasjonen fortsatte gjennom 1700- og 1800-tallet, inkludert i verkene til Michael William Balfæ, og operaene til de store italienske komponistene, så vel som Mozart, Beethoven og Meyerbeer, fortsatte å dominere den musikalske scenen i England."
+      },
+      {
+        "clean": "Supertungt hydrogen, den radioaktive isotopen tritium (3H eller T), har ett proton og to nøytroner.",
+        "corrupted": "Supertungt hydrogen, den radioaktive isotopen tritiom (3H eller T), har ett proton og to nøytroner."
+      },
+      {
+        "clean": "Hun vokste opp på Hundhammeren i Malvik og representerte Strindheim IL.",
+        "corrupted": "Hun vokste opp på Hundhammeren i Malvyk og representerte Strindheim IL."
+      },
+      {
+        "clean": "Det finnes eksemplarer av medaljen i sølv og forgylt bronse, blant annet i museer og samlinger.",
+        "corrupted": "Det finnes eksemplarer av medaljen i sølv og forgylt bronse, blant annet i museer og samlynger."
+      },
+      {
+        "clean": "Ved folkeavstemningen om landets styreform i 1905 var Nord-Trøndelag det fylket med tredje høyest andel som stemte for republikk; i noen radikale venstrebastioner på Innherred og i Namdalen var det flertall for republikk.",
+        "corrupted": "Ved folkeavstemningen om landets styreform i 1905 var Nord-Trøndelag det fylket mæd tredje høyest andel som stemte for republikk; i noen radikale venstrebastioner på Innherred og i Namdalen var det flertall for republikk."
+      },
+      {
+        "clean": "I kommunen ligger bl. a.",
+        "corrupted": "I kommunen lygger bl. a."
+      },
+      {
+        "clean": "En av studentene til Onnes, Willem Hendrik Keesom klarte i 1926 å få 1 cm3 helium i fast form ved å påføre ekstra trykk.",
+        "corrupted": "En av studentene til Onnes, Willem Hendrik Keesum klarte i 1926 å få 1 cm3 helium i fast form ved å påføre ekstra trykk."
+      }
+    ],
+    "transposition": [
+      {
+        "clean": "I august 1962 ble han avslørt, arrestert og fengslet i fem år for ulovlige utenlandsreiser og oppfordring til streik.",
+        "corrupted": "I august 1962 ble han avslørt, arrestert og fengslet i fem år ofr ulovlige utenlandsreiser og oppfordring til streik."
+      },
+      {
+        "clean": "Til slutt, etter 17 måneder med forsinkelser, bestemte argentinsk høyesterett at Erich Priebke skulle utleveres.",
+        "corrupted": "Til sultt, etter 17 måneder med forsinkelser, bestemte argentinsk høyesterett at Erich Priebke skulle utleveres."
+      },
+      {
+        "clean": "Halvparten av Uganda sitt statsbudsjett kommer fra utenlandsk bistand.",
+        "corrupted": "Halvparten av Uganda sitt statsbudsjett kommer fra utenladnsk bistand."
+      },
+      {
+        "clean": "Dances far var så imponert over arbeidet at han ga Faraday billetter til Humphry Davys forelesninger i kjemi våren 1812.",
+        "corrupted": "Dances far var så imponert over arbeidet at han ga Faraday billetter til Humphry Davys forelesninger i kjemi våren 1182."
+      },
+      {
+        "clean": "De to sistnevnte gikk begge tapt i brann, men motivene ble gjentatt i 1890-årene.",
+        "corrupted": "De to sisntevnte gikk begge tapt i brann, men motivene ble gjentatt i 1890-årene."
+      },
+      {
+        "clean": "En annen som også har berørt mange mennesker med kunsten sin er Pablo Picasso.",
+        "corrupted": "En annen som også har berørt mange mennesker med kunsten sni er Pablo Picasso."
+      },
+      {
+        "clean": "Denne lille og lettfattelige boken gir en slags kokebokoppskrift for problemløsning som metode.",
+        "corrupted": "Denne lille og lettfattelige boken igr en slags kokebokoppskrift for problemløsning som metode."
+      },
+      {
+        "clean": "De to sistnevnte gikk imidlertid inn for å slå seg sammen uten Tønsberg.",
+        "corrupted": "De to sistnevnte gikk imidlertid inn for å slå seg sammen uten Tøsnberg."
+      },
+      {
+        "clean": "Den danske ledelsen hadde opprinnelig sett for seg en allianse med Storbritannia.",
+        "corrupted": "Den danske ledelsen hadde opprinnelgi sett for seg en allianse med Storbritannia."
+      },
+      {
+        "clean": "Mbaraka Mwinshehe var den mest populære og originale musikeren i Tanzania.",
+        "corrupted": "Mbaraka Mwinshehe var edn mest populære og originale musikeren i Tanzania."
+      },
+      {
+        "clean": "Det var protester fra blant annet Amnesty International og lokale voldelige motstandsgrupper under oppladningen til mesterskapet, men selve turneringen foregikk uten voldelige hendelser.",
+        "corrupted": "Det var protester fra blant annet Amnesty International og lokale voldelige motstandsgrupper under oppladningen til mesterskapet, men selve turneringen foregikk uten voldelige ehndelser."
+      },
+      {
+        "clean": "Fylket hadde da 90 % av landets eksport av klippfisk og saltet fisk.",
+        "corrupted": "Fylket hadde da 90 % av landets eksport av klippfisk og satlet fisk."
+      },
+      {
+        "clean": "Muslimer tror ikke at helvete nødvendigvis betyr evig fortapelse og det er splittelse blant muslimer om hvorvidt noen faktisk vil bli dømt til helvete for evig tid.",
+        "corrupted": "Muslimer tror ikke at hevlete nødvendigvis betyr evig fortapelse og det er splittelse blant muslimer om hvorvidt noen faktisk vil bli dømt til helvete for evig tid."
+      },
+      {
+        "clean": "Flere episoder utforsker ferengienes kapitalistiske livsførsel, mens andre studerer rasens mannsjåvinistiske sosiale normer.",
+        "corrupted": "Flere epiosder utforsker ferengienes kapitalistiske livsførsel, mens andre studerer rasens mannsjåvinistiske sosiale normer."
+      },
+      {
+        "clean": "Steder oppkalt etter Abel Abel er kanskje tidenes best kjente norske matematiker, og rundt om i verden er det flere steder som er oppkalt etter ham.",
+        "corrupted": "Steder oppkalt etter Abel Abel er kanskje tidenes best kjente norske matematiker, og rundt om i verden er det flere steedr som er oppkalt etter ham."
+      },
+      {
+        "clean": "Det vil si ikke aktive og uten seier som mål.",
+        "corrupted": "Det vil si ikke aktive og uten esier som mål."
+      },
+      {
+        "clean": "Nina Solheim har konkurrert på internasjonalt toppnivå i taekwondo.",
+        "corrupted": "Nina Solheim har konkurrert på internasjonalt topnpivå i taekwondo."
+      },
+      {
+        "clean": "Under presidentkampanjen i 1994 opptrådte Novoselic og Grohl sammen for å støtte John Kerry.",
+        "corrupted": "Under presidentkampanjen i 1994 opptrådte Novoseilc og Grohl sammen for å støtte John Kerry."
+      },
+      {
+        "clean": "De viktigste franske eksportvarene til Norge er industrimaskiner/datamaskiner, biler og elektriske apparater.",
+        "corrupted": "De viktgiste franske eksportvarene til Norge er industrimaskiner/datamaskiner, biler og elektriske apparater."
+      },
+      {
+        "clean": "Det tidligere Åsnes Glassverk ligger på Sjøåsen i sør.",
+        "corrupted": "Det tidligere Åsnes Glasvserk ligger på Sjøåsen i sør."
+      },
+      {
+        "clean": "Storbyproblemer Som en av verdens største byer har Mexico by mange problemer, blant disse er fattigdom, trafikk og forurensing.",
+        "corrupted": "Storbyproblemer Som en av veredns største byer har Mexico by mange problemer, blant disse er fattigdom, trafikk og forurensing."
+      },
+      {
+        "clean": "Stor boligutbygging i tiden 1952–1963 med totalt 3200 leiligheter, vesentlig i varierende blokkbebyggelse og en del rekkehus.",
+        "corrupted": "Stor boligutbygging i tiden 9152–1963 med totalt 3200 leiligheter, vesentlig i varierende blokkbebyggelse og en del rekkehus."
+      },
+      {
+        "clean": "I årene før borgerkrigen ble Franco en profilert, høytstående offiser.",
+        "corrupted": "I årene før borgerkrigen ble Franco en rpofilert, høytstående offiser."
+      },
+      {
+        "clean": "En statue av Plinius på fasaden av Duomo of Como feirer ham som en innfødt.",
+        "corrupted": "En statue av Plinius på fasaden av Duomo of Como feirer ham osm en innfødt."
+      },
+      {
+        "clean": "I stedet finnes der teorier om at disse har havnet her i forbindelse med at en stjerne har passert gjennom solsystemets ytterkanter.",
+        "corrupted": "I stedet finnes dre teorier om at disse har havnet her i forbindelse med at en stjerne har passert gjennom solsystemets ytterkanter."
+      },
+      {
+        "clean": "Befolkningen vokste raskt i denne perioden, noe de tusenvis av gårdsnavn som slutter på -rud viser.",
+        "corrupted": "Befolkningen vokste raskt i denne perioden, noe de tusenvis av gårsdnavn som slutter på -rud viser."
+      },
+      {
+        "clean": "Bodø huser flere nasjonale og internasjonale bedrifter, som maskin- og utstyrselskapet Rapp Marine AS med hovedkvarter i Bodø og datterselskaper i Seattle (USA), Peterhead (Skottland( og fabrikk i Serbia.",
+        "corrupted": "Bodø huser flere nasjonale og internasjonale bedrifter, smo maskin- og utstyrselskapet Rapp Marine AS med hovedkvarter i Bodø og datterselskaper i Seattle (USA), Peterhead (Skottland( og fabrikk i Serbia."
+      },
+      {
+        "clean": "I likhet med portugiserne klarte imidlertid heller ikke omanerne å legge under seg de indre deler av Kenya.",
+        "corrupted": "I likhet emd portugiserne klarte imidlertid heller ikke omanerne å legge under seg de indre deler av Kenya."
+      },
+      {
+        "clean": "Vanlig ikon er figuren av et startbatteri.",
+        "corrupted": "Vanilg ikon er figuren av et startbatteri."
+      },
+      {
+        "clean": "Dette avhenger av at visse skyer anrikes med tyngre stoff ettersom eldre stjerner dør og støter bort store deler av sin materie.",
+        "corrupted": "Dette avhenger av at visse skyer anrikes med tyngre stoff ettersom edlre stjerner dør og støter bort store deler av sin materie."
+      }
+    ],
+    "letter_drop": [
+      {
+        "clean": "Databasen vedlikeholdes av Nasjonalbiblioteket og er et samarbeid mellom dem og Universitetsbiblioteket i Tromsø.",
+        "corrupted": "Databasen vedlikeholdes av Nasjonalbiblioteket og er et samarbed mellom dem og Universitetsbiblioteket i Tromsø."
+      },
+      {
+        "clean": "Da uavhengighet ble oppnådd i 1975, etablerte lederne av FRELIMOs militære kampanje raskt en ettpartistat alliert med den sovjetiske blokken og forbød rivaliserende politisk aktivitet.",
+        "corrupted": "Da uavhengighet ble oppnådd i 1975, etablerte lederne av FRELIMOs militære kampanje rast en ettpartistat alliert med den sovjetiske blokken og forbød rivaliserende politisk aktivitet."
+      },
+      {
+        "clean": "Parkveien løper sørover forbi studentenes servicesenter Studentsenteret til Nygårdsparken, og Olaf Ryes vei løper vestover forbi det studentdrevne konsertstedet Hulen mot strøket Møhlenpris som ligger sør og vest for høyden.",
+        "corrupted": "Parkveien løper sørover forbi studentenes servicesenter Studentsenteret til Nygårdsparken, og Olaf Rys vei løper vestover forbi det studentdrevne konsertstedet Hulen mot strøket Møhlenpris som ligger sør og vest for høyden."
+      },
+      {
+        "clean": "Bergens Sjøfartsmuseum ligger like ved de kulturhistoriske samlinger, og har utstillinger som dekker hele sjøfartshistorien fra de eldste tider til i dag, med en rekke unike gjenstander og en omfattende samling modeller av kjente fartøyer.",
+        "corrupted": "Bergens Sjøfartsmuseum ligger like ved de kulturhistoriske samlinger, og har utstillinger som dekker hele sjøfartshistorien fra de eldste tider til i dag, med en rekke unike gjenstnder og en omfattende samling modeller av kjente fartøyer."
+      },
+      {
+        "clean": "Man setter stavene i snøen samtidig med at man setter skien i snøen på samme side som hengarmen.",
+        "corrupted": "Man setter stavene i søen samtidig med at man setter skien i snøen på samme side som hengarmen."
+      },
+      {
+        "clean": "Norsk Grafisk Forbund gikk inn i forbundet med virkning fra 1. januar 2006.",
+        "corrupted": "Norsk Grafisk Forbund gikk inn i forbundet med virkning fra 1. januar 206."
+      },
+      {
+        "clean": "Jorden hadde dermed lavest verdi.",
+        "corrupted": "Jorden hadde dermed lavst verdi."
+      },
+      {
+        "clean": "Glimt overrasket imidlertid alle, og sikret sin andre strake eliteserie-tittel etter å ha slått 3-0 borte i siste serierunde.",
+        "corrupted": "Glimt overrasket imidlertid alle, og sikret sin andre strake eliteserie-tittel etter å ha slått 3-0 bore i siste serierunde."
+      },
+      {
+        "clean": "Storgården på Gausel er også et godt funn av en folkevandringtidsgård.",
+        "corrupted": "Storgården på Gausel er også et godt funn av en folkvandringtidsgård."
+      },
+      {
+        "clean": "I tillegg er det flere teatergrupper, deriblant amatørteatrene Tønsberg amatørteater og Sjøbodteateret, med fast tilholdssted på scenen i Papirhuset teater, foruten friteateret Thesbiteateret og det profesjonelle turneteateret Teater Ibsen med base i Skien.",
+        "corrupted": "I tillegg er det flere teatergrupper, deriblant amatørteatrene Tønsberg amatørteater og Sjøbodteateret, med fast tilholdssted på scenen i Papirhuset teater, forutn friteateret Thesbiteateret og det profesjonelle turneteateret Teater Ibsen med base i Skien."
+      },
+      {
+        "clean": "Torleif Kippersund spilte igjen hovedrollen. 1987: På Ekrernes gård av Hens E.",
+        "corrupted": "Torleif Kippersund spilte igjen hovedrollen. 197: På Ekrernes gård av Hens E."
+      },
+      {
+        "clean": "De to største statlige virksomhetene i Bergen er Helse Bergen, Haukeland universitetssykehus og Universitetet i Bergen.",
+        "corrupted": "De to største statlige virksomhetene i Bergen er Helse Beren, Haukeland universitetssykehus og Universitetet i Bergen."
+      },
+      {
+        "clean": "Bandet begynte straks å jobbe med sitt første album for et større plateselskap.",
+        "corrupted": "Bndet begynte straks å jobbe med sitt første album for et større plateselskap."
+      },
+      {
+        "clean": "Nattverdsmåltidet står sentralt i kristen liturgi og teologi, og har sterke teologiske bånd til den jødiske påskefeiringen pesach, hvor et rituelt måltid utgjør en minnehandling for jødenes utgang fra Egypt.",
+        "corrupted": "Nattverdsmåtidet står sentralt i kristen liturgi og teologi, og har sterke teologiske bånd til den jødiske påskefeiringen pesach, hvor et rituelt måltid utgjør en minnehandling for jødenes utgang fra Egypt."
+      },
+      {
+        "clean": "Deskriptiv etikk bruker meningsmålinger for å finne ut hva som er etisk relevant mer enn å bruke prinsipper eller konsekvensutredninger for å anta hva som er rett og galt.",
+        "corrupted": "Deskriptiv etikk bruker meningsmålinger for å finne ut hva som er etisk relevant mer enn å bruke prinsiper eller konsekvensutredninger for å anta hva som er rett og galt."
+      },
+      {
+        "clean": "Senere oppstod det turbulens rundt noen av statsrådene og gjennomgangstonen ble at flere statsråder kom og gikk.",
+        "corrupted": "Senere oppstod det tubulens rundt noen av statsrådene og gjennomgangstonen ble at flere statsråder kom og gikk."
+      },
+      {
+        "clean": "Forskjeller i klima (temperatur og nedbør) fra kysten til innlandet, samt det geologiske underlaget, spiller en stor rolle for planteveksten.",
+        "corrupted": "Forskjeller i klima (temperatur og nedbør) fra kysten til innlandet, samt det geologiske underlaget, spiller en stor rolle for plnteveksten."
+      },
+      {
+        "clean": "Internasjonale ferger gikk tidligere fra utenriksterminalen ved Strandkaien i Vågen.",
+        "corrupted": "Internasjonale ferger gikk tidligere fra utenrikstermnalen ved Strandkaien i Vågen."
+      },
+      {
+        "clean": "Bildene ble fjernet 31. januar 2006 etter en debatt om bildeforbudet i islam, blasfemi og ytringsfrihet.",
+        "corrupted": "Bildene ble fernet 31. januar 2006 etter en debatt om bildeforbudet i islam, blasfemi og ytringsfrihet."
+      },
+      {
+        "clean": "Senere ble det vanlig at sundfiskerne dro på sesongfiske til Nordnorge og Island.",
+        "corrupted": "Senere ble det vanlig at sundfiskerne dro på sesongiske til Nordnorge og Island."
+      },
+      {
+        "clean": "Etter hvert ble brigantaggio også brukt av Napoli mot Kirkestaten og omvendt, og av baronene mot visekongen på Sicilia.",
+        "corrupted": "Etter hvert ble brigantaggio også brukt av Napoli mot Kirkestaten og omvendt, og av baronene mot visekongen på Scilia."
+      },
+      {
+        "clean": "I noen områder etablerte islamsk tro seg.",
+        "corrupted": "I noen områder etblerte islamsk tro seg."
+      },
+      {
+        "clean": "Dette varte til det 18. århundre, da Thailand tok kontroll over de separate rikene som var tilbake.",
+        "corrupted": "Dette varte til det 18. århundre, da Thailand tok kontroll ovr de separate rikene som var tilbake."
+      },
+      {
+        "clean": "Statoil produserer skifergass i Marcellus-området.",
+        "corrupted": "Statoil produserer skfergass i Marcellus-området."
+      },
+      {
+        "clean": "Nasjonalt Garborgsenter åpnet i 2012.",
+        "corrupted": "Nasjonalt Garborgsenter åpnt i 2012."
+      },
+      {
+        "clean": "Kjell Inge Røkke var én av 83 eiere (leasingavtale) av et slikt fly frem til hans BBJ ble videresolgt i november 2003.",
+        "corrupted": "Kjell Inge Røkke var én av 83 eiere (leasingavtale) av et slikt fly frem til hns BBJ ble videresolgt i november 2003."
+      },
+      {
+        "clean": "Verdens utvinnbare beryllium-reserver er anslått til 80 000 tonn, hvorav 65 % ligger i USA.",
+        "corrupted": "Verdens utvinnbare beryllium-reserver er anslått til 80 000 tonn, horav 65 % ligger i USA."
+      },
+      {
+        "clean": "Noe bestemt høvdingsete lar seg ikke peke ut som avgjørende for Stavangers fremvekst.",
+        "corrupted": "Noe bestemt høvdingsete lar seg ikke pke ut som avgjørende for Stavangers fremvekst."
+      },
+      {
+        "clean": "Forskjeller i klima (temperatur og nedbør) fra kysten til innlandet, samt det geoglogiske underlaget, spiller en stor rolle for planteveksten.",
+        "corrupted": "Forskjeller i klima (temperatur og nedør) fra kysten til innlandet, samt det geoglogiske underlaget, spiller en stor rolle for planteveksten."
+      },
+      {
+        "clean": "Av denne grunn fikk han aldri innreisevisum til USA, til tross for at han satt i en rekke fagredaksjoner der.",
+        "corrupted": "Av dene grunn fikk han aldri innreisevisum til USA, til tross for at han satt i en rekke fagredaksjoner der."
+      }
+    ],
+    "letter_duplicate": [
+      {
+        "clean": "En folkelivsskildring er også Det går an, skjønt tendensen her er det vesentlige: Almqvist krever større uavhengighet for ektefellene, nemlig fullstendig økonomisk uavhengighet, samtidig med at han krever et renere, sedeligere syn på ekteskapet.",
+        "corrupted": "En folkelivsskildring er også Det går an, skjønt tendensen her er det vesentlige: Almqvist krever større uavheengighet for ektefellene, nemlig fullstendig økonomisk uavhengighet, samtidig med at han krever et renere, sedeligere syn på ekteskapet."
+      },
+      {
+        "clean": "I tillegg til generell industriell produksjon ble også kjemisk industri viktig, spesielt for produksjon av bleke- og fargemidler.",
+        "corrupted": "I tillegg til generell industriell produksjon ble også kjemisk industri viktig, spesielt for prooduksjon av bleke- og fargemidler."
+      },
+      {
+        "clean": "Kjerringøy handelssted er Norges best bevarte handelssted og ligger 50 minutter nord for Bodø sentrum med bil.",
+        "corrupted": "Kjerringøy handelssted er Norges best bevarte handelssted og liggerr 50 minutter nord for Bodø sentrum med bil."
+      },
+      {
+        "clean": "I 1928 begynte hun som sekretær i Motormännens Riksförbund og møtte her sin tilkommende ektemann, Sture Lindgren (1898–1952), som var forbundets kontorsjef.",
+        "corrupted": "I 1928 begynte hun som sekretær i Motormännens Riksförbund og møtte her sin tilkommende ektemann, Sturre Lindgren (1898–1952), som var forbundets kontorsjef."
+      },
+      {
+        "clean": "Torget ivaretar en rekke bymessige funksjoner, og er møteplass, handelstorg og festplass.",
+        "corrupted": "Torget ivaretar en reekke bymessige funksjoner, og er møteplass, handelstorg og festplass."
+      },
+      {
+        "clean": "Oak Tree Books. s. 176.",
+        "corrupted": "Oak Treee Books. s. 176."
+      },
+      {
+        "clean": "Tales fant et tidspunkt på dagen da hans egen skygge hadde samme lengde som han selv, og han må ha forstått at denne relasjonen gjaldt for alle objekter som kastet skygge.",
+        "corrupted": "Tales fant et tidspunkt på dagen da hans egen skygge hadde samme lengde som han selv, og han må ha forstått at denne relasjonen gjaldt for alle objekter somm kastet skygge."
+      },
+      {
+        "clean": "Tonya Harding-skandalen under Vinter-OL 1994 på Lillehammer økte interessen for kunstløp.",
+        "corrupted": "Tonya Harding-skandalen under Vinter-OL 1994 på Lillehammer økte interessen foor kunstløp."
+      },
+      {
+        "clean": "Sittende statsråder Næringsvirksomhet Rogalendingen har tre primære næringsveier: oljeindustri, mekanisk og metallurgisk industri samt betydelig jordbruk på Jæren.",
+        "corrupted": "Sittende statsråder Næringsvirksomhet Rogalendingen har tre primære næringsveier: oljeindustri, mekanisk og metallurgisk industri samt betydeliig jordbruk på Jæren."
+      },
+      {
+        "clean": "Det utviklet seg miljøer rundt musikken som opprettet uavhengige plateselskap eller skapte visuell kunst, multimedia-forestillinger og fanziner.",
+        "corrupted": "Det utviklett seg miljøer rundt musikken som opprettet uavhengige plateselskap eller skapte visuell kunst, multimedia-forestillinger og fanziner."
+      },
+      {
+        "clean": "Før Arbeiderpartiets 100-årsdag i 1987, fant hønefossingen Egil Halvorsen ut, at Anders Andersen var født i nærheten av Hønefoss, og flyttet minnesmerket til Haug kirkegård.",
+        "corrupted": "Før Arbeiderpartiets 100-årsdag i 1987, fant hønefossingen Egil Halvorsen ut, at Anders Andersen var født i næærheten av Hønefoss, og flyttet minnesmerket til Haug kirkegård."
+      },
+      {
+        "clean": "Bydeler og bylandskap Bodø er delt inn i 14 bydeler.",
+        "corrupted": "Bydeler og bylanndskap Bodø er delt inn i 14 bydeler."
+      },
+      {
+        "clean": "På 1950- og 60-tallet ble det gjennomført en rekke reisende undervisiningsprogrammer som bragte religionen til nærmest all verdens land og terriorier.",
+        "corrupted": "På 1950- og 60-tallet ble det gjennomført en rekke reisende undervisiningsprogrammer som bragte religionen til nærmest all verdens laand og terriorier."
+      },
+      {
+        "clean": "I 1920-årene fikk byen også en kommunal sykepleie.",
+        "corrupted": "I 1920-årene fikk byen ogsåå en kommunal sykepleie."
+      },
+      {
+        "clean": "Bortsett fra noe mindre ferdigstillinger var verket på 37 bøker komplett i år 77.",
+        "corrupted": "Bortseett fra noe mindre ferdigstillinger var verket på 37 bøker komplett i år 77."
+      },
+      {
+        "clean": "Henry Ford bodde senere bare noen hundre meter unna Edison på sitt vintersted i Fort Myers.",
+        "corrupted": "Henry Ford bodde senere bare noen hundre meter unna Eddison på sitt vintersted i Fort Myers."
+      },
+      {
+        "clean": "År 1962 dannet han popbandet Slam Creepers, som etter hvert ble Skifs heltidsjobb. 1966 vant bandet \"Sveriges Radios popbandstävling\".",
+        "corrupted": "År 1962 dannet han popbandet Slam Creepers, som etter hveert ble Skifs heltidsjobb. 1966 vant bandet \"Sveriges Radios popbandstävling\"."
+      },
+      {
+        "clean": "Evolusjonært, som motsatt av kulturelt, er mennesker stort sett altetende, men religiøse og sosiale konstruksjoner ville ofte ha en medbestemmelse i hva mennesker kan og vil spise.",
+        "corrupted": "Evolusjonært, som motsatt av kultureelt, er mennesker stort sett altetende, men religiøse og sosiale konstruksjoner ville ofte ha en medbestemmelse i hva mennesker kan og vil spise."
+      },
+      {
+        "clean": "Ambassadører som ikke leder en utenriksstasjon, men har særlig oppdrag kalles ambassadør en mission spéciale.",
+        "corrupted": "Ambassadører som ikke leder en utenriksstasjon, menn har særlig oppdrag kalles ambassadør en mission spéciale."
+      },
+      {
+        "clean": "Det gjaldt å vinne frem på lovlig vis.",
+        "corrupted": "Det gjaldt å vinne frem på lovlig viss."
+      },
+      {
+        "clean": "Når man har spilt en stund er det ikke uvanlig å huske intervallet mellom strengene, på samme måte som man lærer seg en melodi.",
+        "corrupted": "Når man har spiilt en stund er det ikke uvanlig å huske intervallet mellom strengene, på samme måte som man lærer seg en melodi."
+      },
+      {
+        "clean": "Britisk kronkoloni Ghana ble dannet ved at Gullkysten ble forent med Britisk Togoland og Fante-protektoratet.",
+        "corrupted": "Britisk kronkoloni Ghana ble dannet ved at Gullkysten blle forent med Britisk Togoland og Fante-protektoratet."
+      },
+      {
+        "clean": "Dette ble på bygden til at Valen var tyskvennlig, og han ble helt isolert.",
+        "corrupted": "Dette blle på bygden til at Valen var tyskvennlig, og han ble helt isolert."
+      },
+      {
+        "clean": "Han var 1. vararepresentant til Stortinget fra kjøpstedene i Østfold og Akershus fylker (Drøbak, Fredrikstad, Halden, Moss og Sarpsborg) 1950–1953, og var fast innvalgt representant fra Østfold 1958–1985.",
+        "corrupted": "Han var 1. vararepresentant til Stortinget fra kjøpstedene i Østfold og Akershus fylker (Drøbak, Fredrikstad, Halden, Moss og Sarpsborg) 1950–1953, og var fast innvalgt representant fraa Østfold 1958–1985."
+      },
+      {
+        "clean": "Franco førte en brutal, langtrukken og svært blodig krig, der seier ikke var tilstrekkelig, utryddelse av fienden var et mål i seg selv, og fienden var i prinsipp alle tilhengere av Folkefronten.",
+        "corrupted": "Franco førte en brutal, langtrukken og svært blodig krig, der seier ikke var tilstrekkelig, utryddelse av fienden var et mål i seg sellv, og fienden var i prinsipp alle tilhengere av Folkefronten."
+      },
+      {
+        "clean": "Fra 1999 var Pakistan et militærdiktatur med president Pervez Musharraf ved makten.",
+        "corrupted": "Fra 1999 var Pakistan et militærdiktatur med pressident Pervez Musharraf ved makten."
+      },
+      {
+        "clean": "I 1624 etablerte de Fort Orange (nederlandsk: Fort Oranje).",
+        "corrupted": "I 1624 etabllerte de Fort Orange (nederlandsk: Fort Oranje)."
+      },
+      {
+        "clean": "Petersburg og nå var på full fart til å bli marxistisk revolusjonær.",
+        "corrupted": "Petersburg og nå var på full fart til å bli marxistiisk revolusjonær."
+      },
+      {
+        "clean": "Første kart over Seattle er fra 23. mai 1853.",
+        "corrupted": "Første kart over Seattle er fraa 23. mai 1853."
+      },
+      {
+        "clean": "Da Franco døde hadde han skaffet seg en formue på 400 millioner Euro (2015 verdi), en formue familien beholdt.",
+        "corrupted": "Da Franco døde hadde han skaffet seeg en formue på 400 millioner Euro (2015 verdi), en formue familien beholdt."
+      }
+    ],
+    "silent_prefix_drop": [
+      {
+        "clean": "I ANS og DA, samt enkeltpersonforetak og indre selskap (som strengt tatt ikke er selskaper i egentlig forstand) er deltakerne ansvarlig for selskapets gjeld med hele sin personlige formue, og disse kalles således selskap med ubegrenset ansvar.",
+        "corrupted": "I ANS og DA, samt enkeltpersonforetak og indre selskap (som strengt tatt ikke er selskaper i egentlig forstand) er deltakerne ansvarlig for selskapets jeld med hele sin personlige formue, og disse kalles således selskap med ubegrenset ansvar."
+      },
+      {
+        "clean": "Hvert slusekammer er 305 meter langt, 33,5 meter bredt og 26 meter dypt.",
+        "corrupted": "Vert slusekammer er 305 meter langt, 33,5 meter bredt og 26 meter dypt."
+      },
+      {
+        "clean": "De så på kommunismen som et resultat av en pågående bevegelse som ikke kan sees løsrevet fra den virkeligheten en til en hver tid befinner seg i.",
+        "corrupted": "De så på kommunismen som et resultat av en pågående bevegelse som ikke kan sees løsrevet fra den virkeligheten en til en ver tid befinner seg i."
+      },
+      {
+        "clean": "Så snart kontakten var gjenopprettet, snudde de iranske myndighetene og hevdet på nytt dødstruslene mot Rushdie.",
+        "corrupted": "Så snart kontakten var jenopprettet, snudde de iranske myndighetene og hevdet på nytt dødstruslene mot Rushdie."
+      },
+      {
+        "clean": "Textpilot fra Include AS gir mulighet for stavekontroll, ordprediksjon, digitale ordbøker og opplesing i alle programmer hvor man leser og skriver.",
+        "corrupted": "Textpilot fra Include AS gir mulighet for stavekontroll, ordprediksjon, digitale ordbøker og opplesing i alle programmer vor man leser og skriver."
+      },
+      {
+        "clean": "Det skulle derfor gå ennå en stund før en ny Arbeiderparti-regjering ble en realitet. 1935–1945: Ny regjeringsepoke og krigstid I 1935 gav Bondepartiet gjennom det såkalte kriseforliket grønt lys for Arbeiderpartiet og Johan Nygaardsvold til å danne en ny regjering.",
+        "corrupted": "Det skulle derfor gå ennå en stund før en ny Arbeiderparti-regjering ble en realitet. 1935–1945: Ny regjeringsepoke og krigstid I 1935 gav Bondepartiet jennom det såkalte kriseforliket grønt lys for Arbeiderpartiet og Johan Nygaardsvold til å danne en ny regjering."
+      },
+      {
+        "clean": "Tilbakevendende figurer Siden serien foregår på en stillestående romstasjon istedenfor et romskip som drar til et nytt sted i hver episode, fikk man muligheten til å introdusere flere tilbakevendende figurer.",
+        "corrupted": "Tilbakevendende figurer Siden serien foregår på en stillestående romstasjon istedenfor et romskip som drar til et nytt sted i ver episode, fikk man muligheten til å introdusere flere tilbakevendende figurer."
+      },
+      {
+        "clean": "Mennesket avviste imidlertid Guds kjærlighet gjennom Adam og Eva sin synd og valgte i stedet egenkjærligheten.",
+        "corrupted": "Mennesket avviste imidlertid Guds kjærlighet jennom Adam og Eva sin synd og valgte i stedet egenkjærligheten."
+      },
+      {
+        "clean": "Hver enkelt form er i Elementer gitt sitt eget navn.",
+        "corrupted": "Ver enkelt form er i Elementer gitt sitt eget navn."
+      },
+      {
+        "clean": "Dette er for det meste basert på hvilke muligheter hvert land har til å betale, bedømt ut fra bruttonasjonalprodukt (BNP), med enkelte omstillinger ut fra gjeld og inntekt pr. innbygger.",
+        "corrupted": "Dette er for det meste basert på vilke muligheter hvert land har til å betale, bedømt ut fra bruttonasjonalprodukt (BNP), med enkelte omstillinger ut fra gjeld og inntekt pr. innbygger."
+      },
+      {
+        "clean": "Disse bakkede landskapene i det nordlige København blir gjennomskåret av en del sjøer og Mølleåen.",
+        "corrupted": "Disse bakkede landskapene i det nordlige København blir jennomskåret av en del sjøer og Mølleåen."
+      },
+      {
+        "clean": "Etter gjeninnføringen av demokrati i 2008 har Pakistan slitt med å tiltrekke seg utenlandske investeringer, og har heller ikke maktet å gjenopprette økonomisk vekst på høyde med nabolandene.",
+        "corrupted": "Etter gjeninnføringen av demokrati i 2008 har Pakistan slitt med å tiltrekke seg utenlandske investeringer, og har heller ikke maktet å jenopprette økonomisk vekst på høyde med nabolandene."
+      },
+      {
+        "clean": "Som senior gjorde han det også bra, og han knivet blant annet med Matti Nykänen om å være den beste og mest stabile hopperen.",
+        "corrupted": "Som senior jorde han det også bra, og han knivet blant annet med Matti Nykänen om å være den beste og mest stabile hopperen."
+      },
+      {
+        "clean": "Generalsekretæren er som regel ansatt, til forskjell fra styrelederen som gjerne blir valgt på organisasjonens landsmøte.",
+        "corrupted": "Generalsekretæren er som regel ansatt, til forskjell fra styrelederen som jerne blir valgt på organisasjonens landsmøte."
+      },
+      {
+        "clean": "Etter hvert flyttet familien til Moss, og da Sophus ble gammel nok begynte han på Nissens latin- og realskole i Christiania.",
+        "corrupted": "Etter vert flyttet familien til Moss, og da Sophus ble gammel nok begynte han på Nissens latin- og realskole i Christiania."
+      },
+      {
+        "clean": "Energimengden som hvert sekund mottas av Jorden, er produsert ved fusjonering av bare to kilo hydrogen.",
+        "corrupted": "Energimengden som vert sekund mottas av Jorden, er produsert ved fusjonering av bare to kilo hydrogen."
+      },
+      {
+        "clean": "Astrologi, av og til omtalt som stjernetydning er tradisjoner og tro bygd på forestillingen om at menneskers skjebne og hendelser på jorda kan fortolkes eller påvirkes av himmellegemenes posisjon i forhold til hverandre.",
+        "corrupted": "Astrologi, av og til omtalt som stjernetydning er tradisjoner og tro bygd på forestillingen om at menneskers skjebne og hendelser på jorda kan fortolkes eller påvirkes av himmellegemenes posisjon i forhold til verandre."
+      },
+      {
+        "clean": "Hun hadde vært gift to ganger tidligere, og hadde to barn med hver av dem.",
+        "corrupted": "Hun hadde vært gift to ganger tidligere, og hadde to barn med ver av dem."
+      },
+      {
+        "clean": "Det store raet går gjennom Tønsberg.",
+        "corrupted": "Det store raet går jennom Tønsberg."
+      },
+      {
+        "clean": "Siden strenger har ulik tykkelse vil en sadel ofte ha en kurve som lar de tynneste strengene hvile litt lavere enn de tykke.",
+        "corrupted": "Siden strenger har ulik tykkelse vil en sadel ofte ha en kurve som lar de tynneste strengene vile litt lavere enn de tykke."
+      },
+      {
+        "clean": "I 1998 undertegnet presidentene i Ecuador og Peru en endelig fredsavtale som gjorde slutt på en nær 200 år gammel grensekonflikt mellom de to landene i Oriente.",
+        "corrupted": "I 1998 undertegnet presidentene i Ecuador og Peru en endelig fredsavtale som jorde slutt på en nær 200 år gammel grensekonflikt mellom de to landene i Oriente."
+      },
+      {
+        "clean": "Hvordan og hvorfor en betegnelse for en germansk stamme som var mindre betydningsfull enn andre, slik som sakserne, kom til å betegne hele landet er ikke kjent.",
+        "corrupted": "Hvordan og vorfor en betegnelse for en germansk stamme som var mindre betydningsfull enn andre, slik som sakserne, kom til å betegne hele landet er ikke kjent."
+      },
+      {
+        "clean": "Den lange avstanden mellom nord og sør med høydeforskjeller innad i landet gjør at Chiles klima varierer sterkt.",
+        "corrupted": "Den lange avstanden mellom nord og sør med høydeforskjeller innad i landet jør at Chiles klima varierer sterkt."
+      },
+      {
+        "clean": "Elva er omkring 1 590 kilometer lang hvorav 789 kilometer går gjennom Bolivia.",
+        "corrupted": "Elva er omkring 1 590 kilometer lang vorav 789 kilometer går gjennom Bolivia."
+      },
+      {
+        "clean": "Den koples da gjerne også elektrisk til denne for ikke å redusere varmeledningen.",
+        "corrupted": "Den koples da jerne også elektrisk til denne for ikke å redusere varmeledningen."
+      },
+      {
+        "clean": "Dette skulle imidlertid forandre seg; Elisæus tapte i begynnelsen av 1880-årene mye penger på noen skipsinvesteringer, og etter hvert begynte han å ty til alkoholen.",
+        "corrupted": "Dette skulle imidlertid forandre seg; Elisæus tapte i begynnelsen av 1880-årene mye penger på noen skipsinvesteringer, og etter vert begynte han å ty til alkoholen."
+      },
+      {
+        "clean": "Den danske kongen ville gjøre hele befolkningen til fromme kristne, blant annet gjennom almueskole og konfirmasjon.",
+        "corrupted": "Den danske kongen ville jøre hele befolkningen til fromme kristne, blant annet gjennom almueskole og konfirmasjon."
+      },
+      {
+        "clean": "Det vil si at alle elevene har hver sin bærbare datamaskin.",
+        "corrupted": "Det vil si at alle elevene har ver sin bærbare datamaskin."
+      },
+      {
+        "clean": "Etter hvert kontrollerte også aztekerne store deler av Mesoamerika, og byens betydning steg.",
+        "corrupted": "Etter vert kontrollerte også aztekerne store deler av Mesoamerika, og byens betydning steg."
+      },
+      {
+        "clean": "I Hellerup litt nord for sentrumsområdet har Microsoft Danmark sitt hovedkontor, med utviklingssenter i tettstedet Vedbæk hvor selskapet har flere hundre ansatte.",
+        "corrupted": "I Hellerup litt nord for sentrumsområdet har Microsoft Danmark sitt hovedkontor, med utviklingssenter i tettstedet Vedbæk vor selskapet har flere hundre ansatte."
+      }
+    ],
+    "dt_confusion": [
+      {
+        "clean": "Nordens Faglige Samorganisasjon (NFS) som er en paraplyorganisasjon for de faglige hovedorganisasjonene i Norden og ble etablert i 1972.",
+        "corrupted": "Nordens Faglige Samorganisasjon (NFS) som er en paraplyorganisasjon for de faglige hovedorganisasjonene i Norden og ble etablerd i 1972."
+      },
+      {
+        "clean": "En variant av det navnet er bevart som navn på en elv i Seattle, Duwamish-elven.",
+        "corrupted": "En variand av det navnet er bevart som navn på en elv i Seattle, Duwamish-elven."
+      },
+      {
+        "clean": "I 2002 kom albumet Klassisk Kalvik som inneholdt 16 av hans mest kjente viser i nyinnspillinger sammen med Praha Filharmoniske Orkester.",
+        "corrupted": "I 2002 kom albumet Klassisk Kalvik som inneholdt 16 av hans mesd kjente viser i nyinnspillinger sammen med Praha Filharmoniske Orkester."
+      },
+      {
+        "clean": "Dateringen av de ulike delen må bli bestemt, om mulig, ved filologisk analyse.",
+        "corrupted": "Dateringen av de ulike delen må bli bestemd, om mulig, ved filologisk analyse."
+      },
+      {
+        "clean": "Her følger er ukomplett liste: Argon Argon er en inert gass som er mer narkotisk enn nitrogen så den er ikke egnet som en pustegass under dykking.",
+        "corrupted": "Her følger er ukomplett liste: Argon Argon er en inert gass som er mer narkotisk enn nitrogen så den er ikke egned som en pustegass under dykking."
+      },
+      {
+        "clean": "I 1883 ble broen Brooklyn Bridge i New York City åpnet, som knytter Brooklyn med Manhattan.",
+        "corrupted": "I 1883 ble broen Brooklyn Bridge i New York City åpned, som knytter Brooklyn med Manhattan."
+      },
+      {
+        "clean": "Tårnets tilknytning til kirkebygget er like gammel som kirkearkitekturen selv, men begynte å få en særlig bastant utforming i middelalderen.",
+        "corrupted": "Tårnets tilknytning til kirkebygged er like gammel som kirkearkitekturen selv, men begynte å få en særlig bastant utforming i middelalderen."
+      },
+      {
+        "clean": "Når strengene er spent slik at de hviler fra sadel til oversadel uten å berøre gripebrettet og båndene, vil de klinge når de spilles, og man har en konstruksjon som kalles gitar.",
+        "corrupted": "Når strengene er spend slik at de hviler fra sadel til oversadel uten å berøre gripebrettet og båndene, vil de klinge når de spilles, og man har en konstruksjon som kalles gitar."
+      },
+      {
+        "clean": "Han har utgitt 20 studioalbum, fra debutalbumet Tusenfryd og grå hverdag i 1971 til det foreløpig siste Ingen vei hjem i 2017.",
+        "corrupted": "Han har utgidt 20 studioalbum, fra debutalbumet Tusenfryd og grå hverdag i 1971 til det foreløpig siste Ingen vei hjem i 2017."
+      },
+      {
+        "clean": "De viktigste handelspartnerne er USA, Storbritannia, Tyskland, Japan og Uganda.",
+        "corrupted": "De viktigste handelspartnerne er USA, Storbritannia, Tysklant, Japan og Uganda."
+      },
+      {
+        "clean": "Kong Frederik III innførte eneveldet, noe som innebar at det knapt var noen juridiske begrensninger i kongens makt.",
+        "corrupted": "Kong Frederik III innførte eneveldet, noe som innebar at det knapt var noen juridiske begrensninger i kongens magt."
+      },
+      {
+        "clean": "Norsk juridisk definisjon av kunst Fordi det i mange tilfeller er andre skatte-, toll- og avgiftssatser på salg og import av kunst sammenlignet med andre gjenstander oppstår det ofte uenigheter om hvorvidt et produkt er å anse som kunst eller ikke.",
+        "corrupted": "Norsk juridisk definisjon av kunst Fordi det i mange tilfeller er andre skatte-, toll- og avgiftssatser på salg og import av kunsd sammenlignet med andre gjenstander oppstår det ofte uenigheter om hvorvidt et produkt er å anse som kunst eller ikke."
+      },
+      {
+        "clean": "I stedet for bueknær har en del hatt skråbånd til avstiving.",
+        "corrupted": "I stedet for bueknær har en del hatt skråbånt til avstiving."
+      },
+      {
+        "clean": "De drev geriljakrigføring mot regimet, uten særlig suksess gjennom hele 1960-tallet.",
+        "corrupted": "De drev geriljakrigføring mot regimed, uten særlig suksess gjennom hele 1960-tallet."
+      },
+      {
+        "clean": "Desimale siffer Tall i titallsystemet er bygd opp av de ti desimale sifrene; 0 (null), 1 (én), 2 (to), 3 (tre), 4 (fire), 5 (fem), 6 (seks), 7 (sju/syv), 8 (åtte) og 9 (ni).",
+        "corrupted": "Desimale siffer Tall i titallsystemet er bygt opp av de ti desimale sifrene; 0 (null), 1 (én), 2 (to), 3 (tre), 4 (fire), 5 (fem), 6 (seks), 7 (sju/syv), 8 (åtte) og 9 (ni)."
+      },
+      {
+        "clean": "Englene (Mala'ika) – Troen på englene skapt for å tjene Allah.",
+        "corrupted": "Englene (Mala'ika) – Troen på englene skapd for å tjene Allah."
+      },
+      {
+        "clean": "Dessverre skjedde ingenting, bortsett fra i Norge, hvor albumet ble en suksess med låter som Desperado og Broken Heart.",
+        "corrupted": "Dessverre skjedde ingenting, bortsett fra i Norge, hvor albumed ble en suksess med låter som Desperado og Broken Heart."
+      },
+      {
+        "clean": "Disse er bundet sammen med hydrogenbindinger, som er dipoler, derav stigeformen.",
+        "corrupted": "Disse er bunded sammen med hydrogenbindinger, som er dipoler, derav stigeformen."
+      },
+      {
+        "clean": "Opprinnelig lå byen på øyer ute i Texcocosjøen, men sjøen er nå for det meste tappet ut.",
+        "corrupted": "Opprinnelig lå byen på øyer ute i Texcocosjøen, men sjøen er nå for det meste tapped ut."
+      },
+      {
+        "clean": "Senere ble det i utstrakt bruk benyttet maritimt mellom skip og kystradiostasjoner.",
+        "corrupted": "Senere ble det i utstragt bruk benyttet maritimt mellom skip og kystradiostasjoner."
+      },
+      {
+        "clean": "Bakkenteigen USN, Universitetet i Sørøst-Norge, Campus Vestfold, ligger på Bakkenteigen, midtveis mellom Ra eller Åsgårdstrand og Horten by.",
+        "corrupted": "Bakkenteigen USN, Universitetet i Sørøst-Norge, Campus Vestfolt, ligger på Bakkenteigen, midtveis mellom Ra eller Åsgårdstrand og Horten by."
+      },
+      {
+        "clean": "Over 90 prosent av ungdom i alderen 16–18 år går videregående utdanning, en økning fra 65 prosent i 1980.",
+        "corrupted": "Over 90 prosent av ungdom i alderen 16–18 år går videregående utdanning, en økning fra 65 prosend i 1980."
+      },
+      {
+        "clean": "Riktig spenn Langrennski har et spenn, dvs. er krummet oppover på midten.",
+        "corrupted": "Riktig spenn Langrennski har et spenn, dvs. er krummed oppover på midten."
+      },
+      {
+        "clean": "Nyere historie I 1996 invaderte Rwandas militære styrker nabolandet Zaïre (dagens DR Kongo) for å slå ned på flere opprørergrupper bestående av hutuer som hadde flyktet dit etter folkemordet og som brukte landet som en base for å gjennomføre angrep på Rwanda.",
+        "corrupted": "Nyere historie I 1996 invaderte Rwandas militære styrker nabolandet Zaïre (dagens DR Kongo) for å slå ned på flere opprørergrupper bestående av hutuer som hadde flyktet dit etter folkemorded og som brukte landet som en base for å gjennomføre angrep på Rwanda."
+      },
+      {
+        "clean": "En generell misnøye i befolkningen mot vanstyre banet vei for Benito Mussolini, og han fikk Italia med i andre verdenskrig på tysk side.",
+        "corrupted": "En generell misnøye i befolkningen mot vanstyre baned vei for Benito Mussolini, og han fikk Italia med i andre verdenskrig på tysk side."
+      },
+      {
+        "clean": "Andre land med lange tradisjoner for skihopping er Finland, Sverige, Russland, Tsjekkia, Italia, Sveits, Frankrike, Japan, USA og Canada.",
+        "corrupted": "Andre lant med lange tradisjoner for skihopping er Finland, Sverige, Russland, Tsjekkia, Italia, Sveits, Frankrike, Japan, USA og Canada."
+      },
+      {
+        "clean": "Myhre som formann. 1980–1989 Ved Stortingsvalget 1981 kom FrP tilbake på Stortinget med fire mandater.",
+        "corrupted": "Myhre som formann. 1980–1989 Ved Stortingsvalged 1981 kom FrP tilbake på Stortinget med fire mandater."
+      },
+      {
+        "clean": "Universitetet i Addis Abeba ble grunnlagt i 1950.",
+        "corrupted": "Universiteted i Addis Abeba ble grunnlagt i 1950."
+      },
+      {
+        "clean": "Moderne langrennski av komposittlaminat har gjerne en luftig kjerne bestående av treverk og/eller karbon.",
+        "corrupted": "Moderne langrennski av komposittlaminad har gjerne en luftig kjerne bestående av treverk og/eller karbon."
+      },
+      {
+        "clean": "Dette var den første cupfinalen som ble avgjort på straffespark.",
+        "corrupted": "Dette var den første cupfinalen som ble avgjord på straffespark."
+      }
+    ],
+    "og_aa_confusion": [
+      {
+        "clean": "Selskapet begynte å operere charterflygninger til Fjernøsten og Sør-Amerika utstyrt med flymateriell av typen Douglas C-54 Skymaster fra US Air Force.",
+        "corrupted": "Selskapet begynte og operere charterflygninger til Fjernøsten og Sør-Amerika utstyrt med flymateriell av typen Douglas C-54 Skymaster fra US Air Force."
+      },
+      {
+        "clean": "Han var 1. vararepresentant til Stortinget fra kjøpstedene i Østfold og Akershus fylker (Drøbak, Fredrikstad, Halden, Moss og Sarpsborg) 1950–1953, og var fast innvalgt representant fra Østfold 1958–1985.",
+        "corrupted": "Han var 1. vararepresentant til Stortinget fra kjøpstedene i Østfold å Akershus fylker (Drøbak, Fredrikstad, Halden, Moss og Sarpsborg) 1950–1953, og var fast innvalgt representant fra Østfold 1958–1985."
+      },
+      {
+        "clean": "Sri Ramakrishna hevdet alle religioners grunnleggende enhet og tok avstand fra kastevesenet.",
+        "corrupted": "Sri Ramakrishna hevdet alle religioners grunnleggende enhet å tok avstand fra kastevesenet."
+      },
+      {
+        "clean": "Mange tiårs økonomisk fremgang ble brutt sist på 1600-tallet, da avlingene slo feil og en tredjedel av befolkningen sultet i hjel.",
+        "corrupted": "Mange tiårs økonomisk fremgang ble brutt sist på 1600-tallet, da avlingene slo feil å en tredjedel av befolkningen sultet i hjel."
+      },
+      {
+        "clean": "Inkaenes erobring av Ecuador startet ca. 1455, var brutal og varte i omtrent 50 år.",
+        "corrupted": "Inkaenes erobring av Ecuador startet ca. 1455, var brutal å varte i omtrent 50 år."
+      },
+      {
+        "clean": "Forholdet mellom jordskjelv og vulkanisme er komplisert, vulkanisme vil ofte følges av mindre jordskjelv, men de største jordskjelvene oppstår ved større plateforskyvninger, som skaper sprekker og forkastninger.",
+        "corrupted": "Forholdet mellom jordskjelv å vulkanisme er komplisert, vulkanisme vil ofte følges av mindre jordskjelv, men de største jordskjelvene oppstår ved større plateforskyvninger, som skaper sprekker og forkastninger."
+      },
+      {
+        "clean": "De to delene er da forbundet med et lavt eid mellom Rekvedbukta i syd og Engelskbukta i nord.",
+        "corrupted": "De to delene er da forbundet med et lavt eid mellom Rekvedbukta i syd å Engelskbukta i nord."
+      },
+      {
+        "clean": "En måned etter valget, avviste retten opposisjonens klage og godkjente valgresultatet.",
+        "corrupted": "En måned etter valget, avviste retten opposisjonens klage å godkjente valgresultatet."
+      },
+      {
+        "clean": "Et fint kjennetegn på denne modellen er det sort-lakkerte panelet på baksiden og dobbelt eksosanlegg.",
+        "corrupted": "Et fint kjennetegn på denne modellen er det sort-lakkerte panelet på baksiden å dobbelt eksosanlegg."
+      },
+      {
+        "clean": "Spesielt krigen mot Aceh-sultanatet var langvarig (1873–1904) og medførte store tap for begge sider; først da fikk Nederland noenlunde kontroll over området som i dag er Indonesia.",
+        "corrupted": "Spesielt krigen mot Aceh-sultanatet var langvarig (1873–1904) å medførte store tap for begge sider; først da fikk Nederland noenlunde kontroll over området som i dag er Indonesia."
+      },
+      {
+        "clean": "I tillegg til religiøs litteratur har man lagd kalendre, diktsamlinger og lesebøker.",
+        "corrupted": "I tillegg til religiøs litteratur har man lagd kalendre, diktsamlinger å lesebøker."
+      },
+      {
+        "clean": "Den ortodokse kirke har også uttrykt seg sterkt negativt om den katolske kirkes skolastiske tradisjon - bestrebelsen på å forene tro og fornuft, teologi og filosofi.",
+        "corrupted": "Den ortodokse kirke har også uttrykt seg sterkt negativt om den katolske kirkes skolastiske tradisjon - bestrebelsen på og forene tro og fornuft, teologi og filosofi."
+      },
+      {
+        "clean": "Særlig artikulatorisk fonologi (Browman & Goldstein, 1986, 1992) har påvirket måten forskere ser på fonologien og dens forhold til fonetikken.",
+        "corrupted": "Særlig artikulatorisk fonologi (Browman & Goldstein, 1986, 1992) har påvirket måten forskere ser på fonologien å dens forhold til fonetikken."
+      },
+      {
+        "clean": "Dette mangfoldet omfatter et bredt spektrum av tro og praksis; det finnes både monoteistiske, polyteistiske og ateistiske utgaver.",
+        "corrupted": "Dette mangfoldet omfatter et bredt spektrum av tro å praksis; det finnes både monoteistiske, polyteistiske og ateistiske utgaver."
+      },
+      {
+        "clean": "Fett påvirker ostesmaken ved at det er en kilde til fettsyrer, og det er spesielt de kortkjedede fettsyrene som har sterk, karakteristisk smak.",
+        "corrupted": "Fett påvirker ostesmaken ved at det er en kilde til fettsyrer, å det er spesielt de kortkjedede fettsyrene som har sterk, karakteristisk smak."
+      },
+      {
+        "clean": "Regjeringen kom til Molde 23. april etter å oppholdt seg på Stuguflåten, øverst i Romsdalen.",
+        "corrupted": "Regjeringen kom til Molde 23. april etter og oppholdt seg på Stuguflåten, øverst i Romsdalen."
+      },
+      {
+        "clean": "Gran dekker omtrent dobbelt så stort areal som furu og kan på Østlandet vokse helt opp til 1000 meter over havet.",
+        "corrupted": "Gran dekker omtrent dobbelt så stort areal som furu å kan på Østlandet vokse helt opp til 1000 meter over havet."
+      },
+      {
+        "clean": "Områdene er Eiganes og Tasta, Hinna og Hillevåg, Storhaug og Hundvåg og Madla.",
+        "corrupted": "Områdene er Eiganes å Tasta, Hinna og Hillevåg, Storhaug og Hundvåg og Madla."
+      },
+      {
+        "clean": "I 1994 kom ny struktur i biblioteket, katalog og utlånssystemer på EDB.",
+        "corrupted": "I 1994 kom ny struktur i biblioteket, katalog å utlånssystemer på EDB."
+      },
+      {
+        "clean": "Hashemi, sønn av den tidligere presidenten i Iran og direktør i et av datterselskapene til det statlige iranske oljeselskapet NIOC, var angivelig en av Hortons viktigste rådgivere.",
+        "corrupted": "Hashemi, sønn av den tidligere presidenten i Iran å direktør i et av datterselskapene til det statlige iranske oljeselskapet NIOC, var angivelig en av Hortons viktigste rådgivere."
+      },
+      {
+        "clean": "Norge står utenfor EU etter folkeavstemningene i 1972 og i 1994, men er medlem av EFTA, en del av Schengenavtalen, og er sammen med Island og Liechtenstein en del av det indre markedet i EU gjennom EØS-avtalen.",
+        "corrupted": "Norge står utenfor EU etter folkeavstemningene i 1972 å i 1994, men er medlem av EFTA, en del av Schengenavtalen, og er sammen med Island og Liechtenstein en del av det indre markedet i EU gjennom EØS-avtalen."
+      },
+      {
+        "clean": "I respons til depresjonen gjennomførte kongressen og Hoover-administrasjonen et noe isolasjonistisk Smoot-Hawley tariffprogram og, med sitt offentlige arbeidsprogram, forsøkte å fastsette prisene for bønder og gjennomførte et offentlig arbeidsprogram basert på troen på at den føderale regjeringen var forpliktet til å holde arbeidsledigheten nede.",
+        "corrupted": "I respons til depresjonen gjennomførte kongressen og Hoover-administrasjonen et noe isolasjonistisk Smoot-Hawley tariffprogram og, med sitt offentlige arbeidsprogram, forsøkte og fastsette prisene for bønder og gjennomførte et offentlig arbeidsprogram basert på troen på at den føderale regjeringen var forpliktet til å holde arbeidsledigheten nede."
+      },
+      {
+        "clean": "Overvekt og fedme var tidligere forbundet med befolkningen i rike land, men på grunn av økt tilgjengelighet på billige karbohydrater er problemet nå i eksplosiv vekst også i fattige land.",
+        "corrupted": "Overvekt å fedme var tidligere forbundet med befolkningen i rike land, men på grunn av økt tilgjengelighet på billige karbohydrater er problemet nå i eksplosiv vekst også i fattige land."
+      },
+      {
+        "clean": "Fjellene er ikke spesielt høye, men ligger på mellom 500 og 800 meter over havet.",
+        "corrupted": "Fjellene er ikke spesielt høye, men ligger på mellom 500 å 800 meter over havet."
+      },
+      {
+        "clean": "De første speil som ble laget (hvis vi ser bort fra vannflater, jf. myten om Narcissos) besto av en plate av polert metall, ofte sølv hvis det var til personlig bruk, men av andre metaller hvis hensikten var å skape et intenst, tilbakekastende lys.",
+        "corrupted": "De første speil som ble laget (hvis vi ser bort fra vannflater, jf. myten om Narcissos) besto av en plate av polert metall, ofte sølv hvis det var til personlig bruk, men av andre metaller hvis hensikten var og skape et intenst, tilbakekastende lys."
+      },
+      {
+        "clean": "Det kan også fastslås med sikkerhet at Euklid virket før Arkimedes og Eratostenes, men etter de første elevene til Platon.",
+        "corrupted": "Det kan også fastslås med sikkerhet at Euklid virket før Arkimedes å Eratostenes, men etter de første elevene til Platon."
+      },
+      {
+        "clean": "Tidligere stjerner I dobbeltstjernesystemer hvor stjernene er nær hverandre kan en av stjernene miste masse til en tyngre ledsager, og bli et objekt med planetmasse.",
+        "corrupted": "Tidligere stjerner I dobbeltstjernesystemer hvor stjernene er nær hverandre kan en av stjernene miste masse til en tyngre ledsager, å bli et objekt med planetmasse."
+      },
+      {
+        "clean": "De brukes også i arkaiske eller pseudoarkaiske tekster med -ed-suffikser for å angi at e-en skal uttales fullt ut, for eksempel cursèd.",
+        "corrupted": "De brukes også i arkaiske eller pseudoarkaiske tekster med -ed-suffikser for og angi at e-en skal uttales fullt ut, for eksempel cursèd."
+      },
+      {
+        "clean": "Disipliner Internasjonale konkurranser i kunstløp holdes for følgende disipliner: Individuell konkurranse Individuell konkurranse arrangeres separat for kvinner og menn.",
+        "corrupted": "Disipliner Internasjonale konkurranser i kunstløp holdes for følgende disipliner: Individuell konkurranse Individuell konkurranse arrangeres separat for kvinner å menn."
+      },
+      {
+        "clean": "Estland spesielt har et nært bånd til Finland da finsk og estisk begge tilhører den finsk-ugriske språkgruppen, og nasjonene er beslektet på samme måte som de skandinaviske landene seg imellom.",
+        "corrupted": "Estland spesielt har et nært bånd til Finland da finsk å estisk begge tilhører den finsk-ugriske språkgruppen, og nasjonene er beslektet på samme måte som de skandinaviske landene seg imellom."
+      }
+    ],
+    "compound_merge": [
+      {
+        "clean": "Stavanger regnes i dag som sentrum for oljeindustrien i Norge og er en av Europas energihovedsteder.",
+        "corrupted": "Stavanger regnes idag som sentrum for oljeindustrien i Norge og er en av Europas energihovedsteder."
+      },
+      {
+        "clean": "Etter at disse områdene har fått islamsk dominans, er hovedområdene for ortodoks kristendom i dag Øst-Europa og Balkan.",
+        "corrupted": "Etter at disse områdene har fått islamsk dominans, er hovedområdene for ortodoks kristendom idag Øst-Europa og Balkan."
+      },
+      {
+        "clean": "Dans i media Dans har vært mye brukt i film, og kan i dag ofte sees i filmer fra Bollywood.",
+        "corrupted": "Dans i media Dans har vært mye brukt i film, og kan idag ofte sees i filmer fra Bollywood."
+      },
+      {
+        "clean": "Stadige sykdomsperioder i barndommen gjorde at han ble skrevet ut av skolen og fikk bo hos morfaren på Mjunebrokka på Vigeland, i det som i dag heter Lindesnes kommune, hvor han fikk anledning til å dyrke interessen for treskjæring.",
+        "corrupted": "Stadige sykdomsperioder i barndommen gjorde at han ble skrevet ut av skolen og fikk bo hos morfaren på Mjunebrokka på Vigeland, i det som idag heter Lindesnes kommune, hvor han fikk anledning til å dyrke interessen for treskjæring."
+      },
+      {
+        "clean": "Med denne plasseringen kom også utvidelsen av anlegget med en bro, og Vigeland satte da straks i gang å planlegge utsmykning av denne, i tillegg til inngangspartiet mot Kirkeveien.",
+        "corrupted": "Med denne plasseringen kom også utvidelsen av anlegget med en bro, og Vigeland satte da straks igang å planlegge utsmykning av denne, i tillegg til inngangspartiet mot Kirkeveien."
+      },
+      {
+        "clean": "Både i antikken og senere i historien frem til i dag er det nedtegnet oversikt over byggverk, og etter hvert som verdensbildet utvidet seg ble kriteriene endret.",
+        "corrupted": "Både i antikken og senere i historien frem til idag er det nedtegnet oversikt over byggverk, og etter hvert som verdensbildet utvidet seg ble kriteriene endret."
+      },
+      {
+        "clean": "Katedralen fra 16–1700-tallet er den største i Mellom-Amerika.",
+        "corrupted": "Katedralen fra 16–1700-tallet er den største imellom-Amerika."
+      },
+      {
+        "clean": "Byen har fortsatt å utvide seg og dekker i dag også områder som tidligere var en del av Halse og Harkmark, deriblant næringsområdet Skinsnes og boligstrøket Ime med egen skole.",
+        "corrupted": "Byen har fortsatt å utvide seg og dekker idag også områder som tidligere var en del av Halse og Harkmark, deriblant næringsområdet Skinsnes og boligstrøket Ime med egen skole."
+      },
+      {
+        "clean": "Stranda fikk et lite vannkraftverk i 1912 og en liten tønnefabrikk ble satt i gang i tilknytning til verket.",
+        "corrupted": "Stranda fikk et lite vannkraftverk i 1912 og en liten tønnefabrikk ble satt igang i tilknytning til verket."
+      },
+      {
+        "clean": "I dag er den franske filmindustrien den mestselgende filmindustrien i Europa.",
+        "corrupted": "Idag er den franske filmindustrien den mestselgende filmindustrien i Europa."
+      },
+      {
+        "clean": "De fleste toppspillerne spiller i dag i den nordamerikanske ligaen NHL.",
+        "corrupted": "De fleste toppspillerne spiller idag i den nordamerikanske ligaen NHL."
+      },
+      {
+        "clean": "Den totale publikumskapasiteten på Brann Stadion er i dag 16 750 tilskuere.",
+        "corrupted": "Den totale publikumskapasiteten på Brann Stadion er idag 16 750 tilskuere."
+      },
+      {
+        "clean": "Den mest fremgangsrike filmen fra denne perioden er sannsynligvis kjærlighetshistorien mellom Scarlett O'Hara og Rhett Butler i Tatt av vinden, en film som selv i dag holder rekorden i antall kinobesøkende.",
+        "corrupted": "Den mest fremgangsrike filmen fra denne perioden er sannsynligvis kjærlighetshistorien mellom Scarlett O'Hara og Rhett Butler i Tatt av vinden, en film som selv idag holder rekorden i antall kinobesøkende."
+      },
+      {
+        "clean": "Hvordan inskripsjonen kom til Verona er et mysterium, men det kan ha kommet ved frakt av eiendelene til Plinius den yngres da toskanske (i dag Umbria) eiendom ved Colle Plinio, nord for Città di Castello, sikkert identifisert ved hans initialer på takflisene.",
+        "corrupted": "Hvordan inskripsjonen kom til Verona er et mysterium, men det kan ha kommet ved frakt av eiendelene til Plinius den yngres da toskanske (idag Umbria) eiendom ved Colle Plinio, nord for Città di Castello, sikkert identifisert ved hans initialer på takflisene."
+      },
+      {
+        "clean": "Etter hvert er det blitt navnet på hele kontinentet, inkludert det som i dag gjerne kalles Afrika sør for Sahara.",
+        "corrupted": "Etter hvert er det blitt navnet på hele kontinentet, inkludert det som idag gjerne kalles Afrika sør for Sahara."
+      },
+      {
+        "clean": "De hadde nemlig søkt Finansdepartementet og fått innvilget lån til å opparbeide området til næringsformål, og vedtok høsten 1968 å sette i gang byggingen av flyplass, alternativt næringsområde.",
+        "corrupted": "De hadde nemlig søkt Finansdepartementet og fått innvilget lån til å opparbeide området til næringsformål, og vedtok høsten 1968 å sette igang byggingen av flyplass, alternativt næringsområde."
+      },
+      {
+        "clean": "Setning VII.2 beskriver det som i dag kalles Euklids algoritme for å beregne største felles divisor for to heltall.",
+        "corrupted": "Setning VII.2 beskriver det som idag kalles Euklids algoritme for å beregne største felles divisor for to heltall."
+      },
+      {
+        "clean": "I kjemi startet det med Robert Boyle (1627–1692), som oppdaget gasser, og presenterte ligningen som i dag er kjent som Boyle-Mariottes lov.",
+        "corrupted": "I kjemi startet det med Robert Boyle (1627–1692), som oppdaget gasser, og presenterte ligningen som idag er kjent som Boyle-Mariottes lov."
+      },
+      {
+        "clean": "Euklidsk geometri Geometri basert på Euklids postulater i Elementer er i dag kalt euklidsk geometri.",
+        "corrupted": "Euklidsk geometri Geometri basert på Euklids postulater i Elementer er idag kalt euklidsk geometri."
+      },
+      {
+        "clean": "I dag regner man med at subtraksjonen kun gjelder i følgende tilfeller (se forøvrig regel 3): IV, IX, XL, XC, CD og CM.",
+        "corrupted": "Idag regner man med at subtraksjonen kun gjelder i følgende tilfeller (se forøvrig regel 3): IV, IX, XL, XC, CD og CM."
+      },
+      {
+        "clean": "Gjennom Poetikken ble de genretrekkene som Aristoteles identifiserte og definerte en konstant referanseramme for ettertiden som eksisterer den dag i dag.",
+        "corrupted": "Gjennom Poetikken ble de genretrekkene som Aristoteles identifiserte og definerte en konstant referanseramme for ettertiden som eksisterer den dag idag."
+      },
+      {
+        "clean": "Da tekstene først ble nedskrevet i sin helhet ble palmeblad benyttet, som har lang konserveringsvarighet og fortsatt finnes brukt til samme formål i dag.",
+        "corrupted": "Da tekstene først ble nedskrevet i sin helhet ble palmeblad benyttet, som har lang konserveringsvarighet og fortsatt finnes brukt til samme formål idag."
+      },
+      {
+        "clean": "Island ble befolket av skandinaver i det første årtusen, men språket er ikke lenger gjensidig forståelig med skandinaviske språk slik de snakkes i dag.",
+        "corrupted": "Island ble befolket av skandinaver i det første årtusen, men språket er ikke lenger gjensidig forståelig med skandinaviske språk slik de snakkes idag."
+      },
+      {
+        "clean": "Historie Området til dagens Marokko har vært bebodd siden yngre steinalder, rundt 8000 f.Kr., som sporene etter Capsien-kulturen tyder på, i en tid da Maghreb var mindre tørr enn det er i dag.",
+        "corrupted": "Historie Området til dagens Marokko har vært bebodd siden yngre steinalder, rundt 8000 f.Kr., som sporene etter Capsien-kulturen tyder på, i en tid da Maghreb var mindre tørr enn det er idag."
+      },
+      {
+        "clean": "Erobring Engelsk er i dag et verdensledende språk, og har sin opprinnelse i det språket som ble snakket av de germanske innvandrerne til det nåværende England, anglerne, sakserne og jydene.",
+        "corrupted": "Erobring Engelsk er idag et verdensledende språk, og har sin opprinnelse i det språket som ble snakket av de germanske innvandrerne til det nåværende England, anglerne, sakserne og jydene."
+      },
+      {
+        "clean": "India har i dag over 20 millioner kristne, de fleste i Sør-India.",
+        "corrupted": "India har idag over 20 millioner kristne, de fleste i Sør-India."
+      },
+      {
+        "clean": "Da alt jernet var felt ut for ca. 2,2 milliarder år siden, lå det igjen er skorpe av rust på bunnen av verdenshavene som inneholder 20 ganger mer bundet oksygen enn hva vi i dag finner i fri form.",
+        "corrupted": "Da alt jernet var felt ut for ca. 2,2 milliarder år siden, lå det igjen er skorpe av rust på bunnen av verdenshavene som inneholder 20 ganger mer bundet oksygen enn hva vi idag finner i fri form."
+      },
+      {
+        "clean": "Men arkeologene som studerer initialfasen i bosetningen i det som i dag er Norge regner med at de første menneskene som kom hit fulgte kysten langs det som i dag er Bohuslân.",
+        "corrupted": "Men arkeologene som studerer initialfasen i bosetningen i det som idag er Norge regner med at de første menneskene som kom hit fulgte kysten langs det som i dag er Bohuslân."
+      },
+      {
+        "clean": "Dette satte USA i stand til å bli verdensledende leverandør av helium.",
+        "corrupted": "Dette satte USA istand til å bli verdensledende leverandør av helium."
+      },
+      {
+        "clean": "I dag leveres ordinære hjemmemaskiner med platelager med kapasitet opp mot flere terabyte.",
+        "corrupted": "Idag leveres ordinære hjemmemaskiner med platelager med kapasitet opp mot flere terabyte."
+      }
+    ],
+    "compound_split": [
+      {
+        "clean": "Imidlertid vil det for en skjev fordeling være slik at gjennomsnitt ikke nødvendigvis er den samme som median eller typetall.",
+        "corrupted": "I midlertid vil det for en skjev fordeling være slik at gjennomsnitt ikke nødvendigvis er den samme som median eller typetall."
+      },
+      {
+        "clean": "I samme intervju sa hun at hun ville komme tilbake til Norge på høsten.",
+        "corrupted": "I samme intervju sa hun at hun ville komme til bake til Norge på høsten."
+      },
+      {
+        "clean": "Enhetene ble koblet sammen med en vanlig RS-232 seriekabel, som imidlertid også ble utstyrt med en kobling som krysset noen av kommunikasjonspinnene.",
+        "corrupted": "Enhetene ble koblet sammen med en vanlig RS-232 seriekabel, som i midlertid også ble utstyrt med en kobling som krysset noen av kommunikasjonspinnene."
+      },
+      {
+        "clean": "Hans personlige inngripen, blant annet med å forby utsatte troppeenheter og å trekke seg tilbake mens det ennå var mulig, førte til massive tap på Wehrmachts side.",
+        "corrupted": "Hans personlige inngripen, blant annet med å forby utsatte troppeenheter og å trekke seg til bake mens det ennå var mulig, førte til massive tap på Wehrmachts side."
+      },
+      {
+        "clean": "Kjelen forventes tilbake fra Storbritannia i løpet av 2023.",
+        "corrupted": "Kjelen forventes til bake fra Storbritannia i løpet av 2023."
+      },
+      {
+        "clean": "Muslimer mener at bare den originale Koranen på arabisk er Allahs perfekte åpenbaring, fordi oversettelser alltid er ufullkomne på grunn av oversettelsesfeil, forskjeller i hva slags ord som eksisterer på forskjellige språk, og forskjeller i nyanser av betydningen av ord på forskjellige språk.",
+        "corrupted": "Muslimer mener at bare den originale Koranen på arabisk er Allahs perfekte åpenbaring, for di oversettelser alltid er ufullkomne på grunn av oversettelsesfeil, forskjeller i hva slags ord som eksisterer på forskjellige språk, og forskjeller i nyanser av betydningen av ord på forskjellige språk."
+      },
+      {
+        "clean": "Dette er fordi dommerne i konkurransen vil se at utøverne viser allsidighet.",
+        "corrupted": "Dette er for di dommerne i konkurransen vil se at utøverne viser allsidighet."
+      },
+      {
+        "clean": "Diktet har imidlertid flere aspekter, liksom dikterens liv og verk hadde det.",
+        "corrupted": "Diktet har i midlertid flere aspekter, liksom dikterens liv og verk hadde det."
+      },
+      {
+        "clean": "Ofte var ønsket om hvordan samfunnet burde være annerledes enn hvordan den faktisk var.",
+        "corrupted": "Ofte var ønsket om hvor dan samfunnet burde være annerledes enn hvordan den faktisk var."
+      },
+      {
+        "clean": "Norge er imidlertid tilknyttet EUs indre marked og medfølgende regelverk gjennom EØS-avtalen som trådte i kraft i 1994.",
+        "corrupted": "Norge er i midlertid tilknyttet EUs indre marked og medfølgende regelverk gjennom EØS-avtalen som trådte i kraft i 1994."
+      },
+      {
+        "clean": "Halsfeste (engelsk: neck joint eller heel) betegner hvordan en hals er montert på gitarkroppen, metoden som er brukt.",
+        "corrupted": "Halsfeste (engelsk: neck joint eller heel) betegner hvor dan en hals er montert på gitarkroppen, metoden som er brukt."
+      },
+      {
+        "clean": "Kombinerer man imidlertid en SE-SMR med en høytemperatur, strømproduserende brenselcelle, for eksempel en av typen fastoksid (Solid Oxide Fuel Cell) kan man utnytte temperaturen fra brenselcellen til å regenerere absorbenten, og få en totalvirkningsgrad på 85%.",
+        "corrupted": "Kombinerer man i midlertid en SE-SMR med en høytemperatur, strømproduserende brenselcelle, for eksempel en av typen fastoksid (Solid Oxide Fuel Cell) kan man utnytte temperaturen fra brenselcellen til å regenerere absorbenten, og få en totalvirkningsgrad på 85%."
+      },
+      {
+        "clean": "Det er ikke lett å si noe sikkert om hvordan Ibsen selv så på sitt forhold til anarkismen.",
+        "corrupted": "Det er ikke lett å si noe sikkert om hvor dan Ibsen selv så på sitt forhold til anarkismen."
+      },
+      {
+        "clean": "De er imidlertid offisielt akseptert brukt med det internasjonalt systemet, SI.",
+        "corrupted": "De er i midlertid offisielt akseptert brukt med det internasjonalt systemet, SI."
+      },
+      {
+        "clean": "Fordi slike forbindelser utgjør hovedbestanddelen av alle kjente levende organismer kalles de organiske forbindelser, og læren om disse kalles organisk kjemi.",
+        "corrupted": "For di slike forbindelser utgjør hovedbestanddelen av alle kjente levende organismer kalles de organiske forbindelser, og læren om disse kalles organisk kjemi."
+      },
+      {
+        "clean": "Jødene grunnla en omfattende diamanthandel, som byen dog stort sett mistet etter andre verdenskrig fordi den jødiske befolkningen ble deportert.",
+        "corrupted": "Jødene grunnla en omfattende diamanthandel, som byen dog stort sett mistet etter andre verdenskrig for di den jødiske befolkningen ble deportert."
+      },
+      {
+        "clean": "Innenfor Skottland har monarkiet i Storbritannia fortsatt å bruke en rekke stiler, titler og andre kongelige symboler for statsskap som er spesifikke for kongeriket Skottland fra før foreningen.",
+        "corrupted": "Innenfor Skottland har monarkiet i Storbritannia fort satt å bruke en rekke stiler, titler og andre kongelige symboler for statsskap som er spesifikke for kongeriket Skottland fra før foreningen."
+      },
+      {
+        "clean": "Dessuten finnes det som regel diverse ytre enheter, slik som skjerm, tastatur, mus, skriver og andre inn/ut-enheter.",
+        "corrupted": "Dess uten finnes det som regel diverse ytre enheter, slik som skjerm, tastatur, mus, skriver og andre inn/ut-enheter."
+      },
+      {
+        "clean": "Rovdyr kan dessuten lettere bli lagt merke til i åpent landskap.",
+        "corrupted": "Rovdyr kan dess uten lettere bli lagt merke til i åpent landskap."
+      },
+      {
+        "clean": "Likevel, økonomiske analytikere var uenige med regjeringens estimater og spådde en økonomisk vekst på en median på 1,5 prosent.",
+        "corrupted": "Like vel, økonomiske analytikere var uenige med regjeringens estimater og spådde en økonomisk vekst på en median på 1,5 prosent."
+      },
+      {
+        "clean": "Skrivebordsmiljøene er dessuten laget slik at programmer som er laget for ett skal fungere like godt i et annet.",
+        "corrupted": "Skrivebordsmiljøene er dess uten laget slik at programmer som er laget for ett skal fungere like godt i et annet."
+      },
+      {
+        "clean": "Da GT skulle oversettes til latin fulgte apokryfene med fordi det ble bestemt på to kirkemøter at man skulle følge Septuagintas oversettelse, altså den greske og ikke originaltekstene på hebraisk.",
+        "corrupted": "Da GT skulle oversettes til latin fulgte apokryfene med for di det ble bestemt på to kirkemøter at man skulle følge Septuagintas oversettelse, altså den greske og ikke originaltekstene på hebraisk."
+      },
+      {
+        "clean": "Dessuten Leksvik i Nord-Trøndelag fylke.",
+        "corrupted": "Dess uten Leksvik i Nord-Trøndelag fylke."
+      },
+      {
+        "clean": "Å kontrollere Haifa var kritisk i den påfølgende arabisk-israelske krig i 1948, ettersom det var den fremste industri- og havnebyen i britisk Palestina.",
+        "corrupted": "Å kontrollere Haifa var kritisk i den påfølgende arabisk-israelske krig i 1948, etter som det var den fremste industri- og havnebyen i britisk Palestina."
+      },
+      {
+        "clean": "Dersom alt kan forklares ut fra vann, så er ingenting lenger mystisk - alt har en naturlig forklaring og kan være forståelig for mennesketanken.",
+        "corrupted": "Der som alt kan forklares ut fra vann, så er ingenting lenger mystisk - alt har en naturlig forklaring og kan være forståelig for mennesketanken."
+      },
+      {
+        "clean": "Uten å gå inn på hvorfor det forholder seg slik, fører det til at N-type transistorer i samme teknologi blir noe hurtigere enn P-typer (se lengre ned).",
+        "corrupted": "Uten å gå inn på hvor for det forholder seg slik, fører det til at N-type transistorer i samme teknologi blir noe hurtigere enn P-typer (se lengre ned)."
+      },
+      {
+        "clean": "De eldste nåværende buekorpsene ble dannet på midten av 1800-tallet som en imitasjonslek for guttebarn etter mønster av de voksne mennenes borgervæpning som i Bergen har røtter tilbake til 1400-tallet.",
+        "corrupted": "De eldste nåværende buekorpsene ble dannet på midten av 1800-tallet som en imitasjonslek for guttebarn etter mønster av de voksne mennenes borgervæpning som i Bergen har røtter til bake til 1400-tallet."
+      },
+      {
+        "clean": "Før man bruker standardavvik bør man bruke et histogram eller en frekvenstabell for å undersøke om datasettet er normalfordelt da mange statistiske metoder ikke kan stoles på dersom datasettet har skjevhet eller ekstremverdier.",
+        "corrupted": "Før man bruker standardavvik bør man bruke et histogram eller en frekvenstabell for å undersøke om datasettet er normalfordelt da mange statistiske metoder ikke kan stoles på der som datasettet har skjevhet eller ekstremverdier."
+      },
+      {
+        "clean": "Kirken skal ha spilt en viktig rolle i å skape rasemessige konflikter mellom hutuene og tutsiene, delvis fordi hutuene, som utgjorde flertallet av befolkningen, var mer villige til å konvertere.",
+        "corrupted": "Kirken skal ha spilt en viktig rolle i å skape rasemessige konflikter mellom hutuene og tutsiene, delvis for di hutuene, som utgjorde flertallet av befolkningen, var mer villige til å konvertere."
+      },
+      {
+        "clean": "Manager Bygget storlag for Blackburn Rovers Dalglish vendte tilbake som manager i oktober 1991, med 2.-divisjonslaget Blackburn Rovers, som han ledet til opprykk til den nyoppstartede FA Premier League.",
+        "corrupted": "Manager Bygget storlag for Blackburn Rovers Dalglish vendte til bake som manager i oktober 1991, med 2.-divisjonslaget Blackburn Rovers, som han ledet til opprykk til den nyoppstartede FA Premier League."
+      }
+    ],
+    "clean_text": [
+      {
+        "clean": "Etter at Goguryeo-riket falt ledet general Dae Joyeong en gruppe til Jilin i Mandsjuria der han etablerte nasjonen Balhae (kinesisk; Bohai) som en etterfølger av Goguryeo og tok tilbake kontrollen over de tapte nordlige områdene.",
+        "corrupted": "Etter at Goguryeo-riket falt ledet general Dae Joyeong en gruppe til Jilin i Mandsjuria der han etablerte nasjonen Balhae (kinesisk; Bohai) som en etterfølger av Goguryeo og tok tilbake kontrollen over de tapte nordlige områdene."
+      },
+      {
+        "clean": "Prins Oscar er hertug av Skåne.",
+        "corrupted": "Prins Oscar er hertug av Skåne."
+      },
+      {
+        "clean": "Utover i vikingtiden og middelalderen pågikk det innvandring og bosetting av norskspråklige langs kysten nord for Malangen.",
+        "corrupted": "Utover i vikingtiden og middelalderen pågikk det innvandring og bosetting av norskspråklige langs kysten nord for Malangen."
+      },
+      {
+        "clean": "Under gudstjenesten bærer presten og eventuelt andre liturgisk medvirkende liturgiske klær.",
+        "corrupted": "Under gudstjenesten bærer presten og eventuelt andre liturgisk medvirkende liturgiske klær."
+      },
+      {
+        "clean": "Men samtidig begynte oppbyggingen av politisk-filosofiske systemer med utgangspunkt i forestillinger om naturtilstanden.",
+        "corrupted": "Men samtidig begynte oppbyggingen av politisk-filosofiske systemer med utgangspunkt i forestillinger om naturtilstanden."
+      },
+      {
+        "clean": "Det er enda ikke blitt klonet et menneske i verden, men noen forskere har sagt at de har som mål å klone mennesker.",
+        "corrupted": "Det er enda ikke blitt klonet et menneske i verden, men noen forskere har sagt at de har som mål å klone mennesker."
+      },
+      {
+        "clean": "Bakgrunnen var at NRK ville organisere konkurransen som resten av Norden.",
+        "corrupted": "Bakgrunnen var at NRK ville organisere konkurransen som resten av Norden."
+      },
+      {
+        "clean": "Ulsteinvik, Fosnavåg og Åndalsnes er de yngste byene i fylket.",
+        "corrupted": "Ulsteinvik, Fosnavåg og Åndalsnes er de yngste byene i fylket."
+      },
+      {
+        "clean": "New Yorks høyeste fjell, Mount Marcy (1629 meter over havet) ligger i denne fjellkjeden.",
+        "corrupted": "New Yorks høyeste fjell, Mount Marcy (1629 meter over havet) ligger i denne fjellkjeden."
+      },
+      {
+        "clean": "Attentatet Hun ble, etter at begge var blitt arrestert, skutt sammen med Liebknecht den 15. januar 1919 av høyreorienterte frikorps-soldater under det mislykkede spartakistopprøret i Berlin.",
+        "corrupted": "Attentatet Hun ble, etter at begge var blitt arrestert, skutt sammen med Liebknecht den 15. januar 1919 av høyreorienterte frikorps-soldater under det mislykkede spartakistopprøret i Berlin."
+      },
+      {
+        "clean": "Bergen var administrasjonsbyen i fylket, og 54 % av hordalendingene bor i Bergen kommune.",
+        "corrupted": "Bergen var administrasjonsbyen i fylket, og 54 % av hordalendingene bor i Bergen kommune."
+      },
+      {
+        "clean": "I Stavanger finner vi Varden kirke og i Trondheim Tempe kirke.",
+        "corrupted": "I Stavanger finner vi Varden kirke og i Trondheim Tempe kirke."
+      },
+      {
+        "clean": "Platon var glad i å gjøre narr av de førsokratiske filosofene, men det er ikke utenkelig at historien har hatt en kjerne av sannhet.",
+        "corrupted": "Platon var glad i å gjøre narr av de førsokratiske filosofene, men det er ikke utenkelig at historien har hatt en kjerne av sannhet."
+      },
+      {
+        "clean": "Johan Sætre spilte også fotball for Nybergsund IL.",
+        "corrupted": "Johan Sætre spilte også fotball for Nybergsund IL."
+      },
+      {
+        "clean": "Rustin fungerte som Kings fremste rådgiver og mentor i hans tidligste aktivisme, og var en hovedorganisator for marsjen mot Washington i 1963.",
+        "corrupted": "Rustin fungerte som Kings fremste rådgiver og mentor i hans tidligste aktivisme, og var en hovedorganisator for marsjen mot Washington i 1963."
+      },
+      {
+        "clean": "Dette himmelkartet, i følge med en tolkning av samme, utgjør et horoskop.",
+        "corrupted": "Dette himmelkartet, i følge med en tolkning av samme, utgjør et horoskop."
+      },
+      {
+        "clean": "Hovdebygda i Ørsta hørte den gangen administrativt sammen med Volda, som var sentrum.",
+        "corrupted": "Hovdebygda i Ørsta hørte den gangen administrativt sammen med Volda, som var sentrum."
+      },
+      {
+        "clean": "Fiske og jordbruk hold seg oppe til 1960-tallet.",
+        "corrupted": "Fiske og jordbruk hold seg oppe til 1960-tallet."
+      },
+      {
+        "clean": "Samtidig underviste Ingvar Wedervang i mer næringslivsrettet sosialøkonomi ved Christiania handelsgymnasium, og i statsøkonomi ved Det Kongelige Frederiks Universitet (dagens Universitetet i Oslo).",
+        "corrupted": "Samtidig underviste Ingvar Wedervang i mer næringslivsrettet sosialøkonomi ved Christiania handelsgymnasium, og i statsøkonomi ved Det Kongelige Frederiks Universitet (dagens Universitetet i Oslo)."
+      },
+      {
+        "clean": "Begena er en tistrenget lyre som er særegen for de nordlige høylandsområdene i Etiopia og Eritrea.",
+        "corrupted": "Begena er en tistrenget lyre som er særegen for de nordlige høylandsområdene i Etiopia og Eritrea."
+      },
+      {
+        "clean": "Opphavsrett Både Linuxkjernen og GNU-systemet er lisensiert under GNU General Public License (GPL).",
+        "corrupted": "Opphavsrett Både Linuxkjernen og GNU-systemet er lisensiert under GNU General Public License (GPL)."
+      },
+      {
+        "clean": "Han hadde ikke vist tegn på depresjon før hendelsen; tvert imot hadde han satt opp en liste over gjøremål som skulle gjennomføres etter den helgen.",
+        "corrupted": "Han hadde ikke vist tegn på depresjon før hendelsen; tvert imot hadde han satt opp en liste over gjøremål som skulle gjennomføres etter den helgen."
+      },
+      {
+        "clean": "I 1964 flyttet Eggen til Oslo for å utdanne seg til å bli lektor, samtidig som han spilte for Vålerenga og det norske landslaget, før han returnerte til Trondheim i 1966.",
+        "corrupted": "I 1964 flyttet Eggen til Oslo for å utdanne seg til å bli lektor, samtidig som han spilte for Vålerenga og det norske landslaget, før han returnerte til Trondheim i 1966."
+      },
+      {
+        "clean": "De Gaulle sørget for en styrket presidentmakt og maktet å holde landet relativt stabilt mens han avsluttet den franske deltagelsen i kolonikrigene.",
+        "corrupted": "De Gaulle sørget for en styrket presidentmakt og maktet å holde landet relativt stabilt mens han avsluttet den franske deltagelsen i kolonikrigene."
+      },
+      {
+        "clean": "Den første seieren kom ikke før i 5. serierunde, da RBK slo Vålerenga 2-0.",
+        "corrupted": "Den første seieren kom ikke før i 5. serierunde, da RBK slo Vålerenga 2-0."
+      },
+      {
+        "clean": "Wedervang ble til slutt en forkjemper for å bringe det praktisk rettede økonomistudiet ut av Universitetet i Oslo, og opprette et helt eget lærested med siviløkonomisk utdanning etter utenlandsk modell.",
+        "corrupted": "Wedervang ble til slutt en forkjemper for å bringe det praktisk rettede økonomistudiet ut av Universitetet i Oslo, og opprette et helt eget lærested med siviløkonomisk utdanning etter utenlandsk modell."
+      },
+      {
+        "clean": "Den nasjonale euforien etter at vi fikk vår grunnlov i 1814 spilte nok også inn, med kong Olav den hellige som en vesentlig historisk markør.",
+        "corrupted": "Den nasjonale euforien etter at vi fikk vår grunnlov i 1814 spilte nok også inn, med kong Olav den hellige som en vesentlig historisk markør."
+      },
+      {
+        "clean": "Effekten er forbløffende og gir en utrolig skarphet og realisme.",
+        "corrupted": "Effekten er forbløffende og gir en utrolig skarphet og realisme."
+      },
+      {
+        "clean": "Litleré avtalte med forlaget Philipsen i København at den danske versjonen skulle komme ut først, mens versjonen på nynorsk skulle være 50 øre billigere.",
+        "corrupted": "Litleré avtalte med forlaget Philipsen i København at den danske versjonen skulle komme ut først, mens versjonen på nynorsk skulle være 50 øre billigere."
+      },
+      {
+        "clean": "To andre filmer av Wam og Vennerød havnet på henholdsvis en 8.- og 10.-plass.",
+        "corrupted": "To andre filmer av Wam og Vennerød havnet på henholdsvis en 8.- og 10.-plass."
+      },
+      {
+        "clean": "MOSFET eller også IGFET: Kanalen påvirkes av feltet fra inngangen gjennom et tynt, godt isolerende sjikt.",
+        "corrupted": "MOSFET eller også IGFET: Kanalen påvirkes av feltet fra inngangen gjennom et tynt, godt isolerende sjikt."
+      },
+      {
+        "clean": "Denne siden av strømmen het Nygårdstangen, et navn som i dag også dekker de gjenfylte områdene ved nordenden av Store Lungegårdsvannet.",
+        "corrupted": "Denne siden av strømmen het Nygårdstangen, et navn som i dag også dekker de gjenfylte områdene ved nordenden av Store Lungegårdsvannet."
+      },
+      {
+        "clean": "ISU-poengsystemet Etter klager som følge av bedømmingen under Vinter-OL i 2002, begynte International Skating Union å utvikle et alternativt poengsystem til det daværende 6.0-systemet.",
+        "corrupted": "ISU-poengsystemet Etter klager som følge av bedømmingen under Vinter-OL i 2002, begynte International Skating Union å utvikle et alternativt poengsystem til det daværende 6.0-systemet."
+      },
+      {
+        "clean": "Malawis domstolsapparat er basert på den engelske modellen og består av lavere magistratsdomstoler, en høyere domstol og en appelldomstol.",
+        "corrupted": "Malawis domstolsapparat er basert på den engelske modellen og består av lavere magistratsdomstoler, en høyere domstol og en appelldomstol."
+      },
+      {
+        "clean": "Fjordene i Finnmark er mindre preget av vekslingen mellom terskler og dypere fjordbekkener, og skiller seg slik fra de fleste andre fjordene.",
+        "corrupted": "Fjordene i Finnmark er mindre preget av vekslingen mellom terskler og dypere fjordbekkener, og skiller seg slik fra de fleste andre fjordene."
+      },
+      {
+        "clean": "Landet spenner over tre tidssoner, fra UTC-4 i de vestlige statene, til UTC-3 i de østlige statene (dette er den offisielle tiden i Brasil) og UTC-2 på atlanterhavsøyene.",
+        "corrupted": "Landet spenner over tre tidssoner, fra UTC-4 i de vestlige statene, til UTC-3 i de østlige statene (dette er den offisielle tiden i Brasil) og UTC-2 på atlanterhavsøyene."
+      },
+      {
+        "clean": "Hvor mye tid som eventuelt skal legges til, er opp til dommerens skjønn, og det er også dommeren som avslutter omgangene.",
+        "corrupted": "Hvor mye tid som eventuelt skal legges til, er opp til dommerens skjønn, og det er også dommeren som avslutter omgangene."
+      },
+      {
+        "clean": "I Sverige gikk en i 1974 bort fra å holde møtene under monarkens ledelse, og statsråd betegner der kun selve møtene der regjeringen samles for å fatte offisielle beslutninger.",
+        "corrupted": "I Sverige gikk en i 1974 bort fra å holde møtene under monarkens ledelse, og statsråd betegner der kun selve møtene der regjeringen samles for å fatte offisielle beslutninger."
+      },
+      {
+        "clean": "Tango Buenos Aires er også verdens tangohovedstad.",
+        "corrupted": "Tango Buenos Aires er også verdens tangohovedstad."
+      },
+      {
+        "clean": "Noen av de vanligste trinnene man kan ha i en trinnsekvens: En flyver er et element der man forflytter seg over isen på et bestemt skjær med frifoten over hoftehøyde.",
+        "corrupted": "Noen av de vanligste trinnene man kan ha i en trinnsekvens: En flyver er et element der man forflytter seg over isen på et bestemt skjær med frifoten over hoftehøyde."
+      },
+      {
+        "clean": "Muslimske trossamfunn Bergen Moské har 1725 medlemmer, og 200–300 personer har stilt jevnlig til fredagsbønn.",
+        "corrupted": "Muslimske trossamfunn Bergen Moské har 1725 medlemmer, og 200–300 personer har stilt jevnlig til fredagsbønn."
+      },
+      {
+        "clean": "Molière fikk større betydning i ettertiden, og han ble etterlignet i både Frankrike og England av andre dramatikere.",
+        "corrupted": "Molière fikk større betydning i ettertiden, og han ble etterlignet i både Frankrike og England av andre dramatikere."
+      },
+      {
+        "clean": "Det største finnes i Petén.",
+        "corrupted": "Det største finnes i Petén."
+      },
+      {
+        "clean": "Alois' far (Adolf Hitlers farfar) var samtidig Klaras morfar (Adolf Hitlers oldefar).",
+        "corrupted": "Alois' far (Adolf Hitlers farfar) var samtidig Klaras morfar (Adolf Hitlers oldefar)."
+      },
+      {
+        "clean": "Skansen har også en dyrepark med blant annet elger, ulver, gauper og bjørner.",
+        "corrupted": "Skansen har også en dyrepark med blant annet elger, ulver, gauper og bjørner."
+      },
+      {
+        "clean": "Norge gikk inn i Kalmarunionen med de andre nordiske land i 1397, og etter dens oppløsning i 1450 fortsatte kongefellesskapet med Danmark alene.",
+        "corrupted": "Norge gikk inn i Kalmarunionen med de andre nordiske land i 1397, og etter dens oppløsning i 1450 fortsatte kongefellesskapet med Danmark alene."
+      },
+      {
+        "clean": "Landets hovedeksportvarer er gull og kakao.",
+        "corrupted": "Landets hovedeksportvarer er gull og kakao."
+      },
+      {
+        "clean": "Om all tekst er litteratur (i betydning at all tekst er litteratur) er det behov for en differensiering.",
+        "corrupted": "Om all tekst er litteratur (i betydning at all tekst er litteratur) er det behov for en differensiering."
+      },
+      {
+        "clean": "Historie Konseptet bak hypertekst stammer helt fra middelalderen, da det ble utviklet et system for kryssreferanser.",
+        "corrupted": "Historie Konseptet bak hypertekst stammer helt fra middelalderen, da det ble utviklet et system for kryssreferanser."
+      },
+      {
+        "clean": "I 1941 gikk imidlertid de allierte til offensiv og trengte italienerne tilbake over grensen til Libya, og deres nederlag førte til at Tyskland gikk inn i krigen i Nord-Afrika med Afrikakorpset.",
+        "corrupted": "I 1941 gikk imidlertid de allierte til offensiv og trengte italienerne tilbake over grensen til Libya, og deres nederlag førte til at Tyskland gikk inn i krigen i Nord-Afrika med Afrikakorpset."
+      },
+      {
+        "clean": "Norge fulgte opp i 2012 da laget ble mestscorende i sin gruppe etter 4 seire på 7 kamper inkludert rekordseieren 12-4 over Tyskland.",
+        "corrupted": "Norge fulgte opp i 2012 da laget ble mestscorende i sin gruppe etter 4 seire på 7 kamper inkludert rekordseieren 12-4 over Tyskland."
+      },
+      {
+        "clean": "Omtrent halve befolkningen lever under den internasjonale fattigdomsgrensen på 1,25 dollar per dag.",
+        "corrupted": "Omtrent halve befolkningen lever under den internasjonale fattigdomsgrensen på 1,25 dollar per dag."
+      },
+      {
+        "clean": "Anders og Tarjer fikk ei jente i 1870, men allerede i 1873 døde Tarjer.",
+        "corrupted": "Anders og Tarjer fikk ei jente i 1870, men allerede i 1873 døde Tarjer."
+      },
+      {
+        "clean": "I denne perioden var det søndre Korea først okkupert av Jin-nasjonen, og ble senere en del av en løs konføderasjon, kalt for Samhan.",
+        "corrupted": "I denne perioden var det søndre Korea først okkupert av Jin-nasjonen, og ble senere en del av en løs konføderasjon, kalt for Samhan."
+      },
+      {
+        "clean": "Nordmennenes dominans ble på begynnelsen av 1960-tallet mindre.",
+        "corrupted": "Nordmennenes dominans ble på begynnelsen av 1960-tallet mindre."
+      },
+      {
+        "clean": "Han opptrådte som visesanger og ga ut flere plater.",
+        "corrupted": "Han opptrådte som visesanger og ga ut flere plater."
+      },
+      {
+        "clean": "I Norge er det omtrent 50 000 gårdsbruk (juli 2008), hvorav 2 680 er økologiske og 35 (2006) som er drevet biologisk-dynamisk.",
+        "corrupted": "I Norge er det omtrent 50 000 gårdsbruk (juli 2008), hvorav 2 680 er økologiske og 35 (2006) som er drevet biologisk-dynamisk."
+      },
+      {
+        "clean": "Men kampanjen var en suksess.",
+        "corrupted": "Men kampanjen var en suksess."
+      },
+      {
+        "clean": "Han gav flere viktige bidrag til teorien for differensialligninger, og likningsteorien hans lå til grunn for Niels Henrik Abels undersøkelse av femtegradslikningen.",
+        "corrupted": "Han gav flere viktige bidrag til teorien for differensialligninger, og likningsteorien hans lå til grunn for Niels Henrik Abels undersøkelse av femtegradslikningen."
+      },
+      {
+        "clean": "Senere (1293 til cirka 1527) ble det hinduistiske Majapahit-riket etablert på Java.",
+        "corrupted": "Senere (1293 til cirka 1527) ble det hinduistiske Majapahit-riket etablert på Java."
+      }
+    ],
+    "correction_filter": [
+      {
+        "description": "Synonym swap: 'informasjon' → 'absolutt'",
+        "type": "reject_overcorrection",
+        "original": "HTML benyttes til å strukturere informasjon – angi noe tekst som overskrifter, avsnitt, lister og så videre – og kan, i en viss grad, brukes til å beskrive utseende og semantikk i et dokument.",
+        "model_output": "HTML benyttes til å strukturere absolutt – angi noe tekst som overskrifter, avsnitt, lister og så videre – og kan, i en viss grad, brukes til å beskrive utseende og semantikk i et dokument.",
+        "expected": "HTML benyttes til å strukturere informasjon – angi noe tekst som overskrifter, avsnitt, lister og så videre – og kan, i en viss grad, brukes til å beskrive utseende og semantikk i et dokument."
+      },
+      {
+        "description": "Synonym swap: 'familiemedlemmene' → 'velkommen'",
+        "type": "reject_overcorrection",
+        "original": "Reaksjonene fra familiemedlemmene uteble ikke.",
+        "model_output": "Reaksjonene fra velkommen uteble ikke.",
+        "expected": "Reaksjonene fra familiemedlemmene uteble ikke."
+      },
+      {
+        "description": "Synonym swap: 'erstattet' → 'interessant'",
+        "type": "reject_overcorrection",
+        "original": "Etter det dramatiske Bolkesjø-landsmøtet samme år, meldte fire av ti stortingsrepresentanter seg ut og etablerte den partipolitisk uavhengige organisasjon FRIdemokratene. 2. juli vedtok FpU å legge seg selv ned, men vedtaket fikk ingen praktisk betydning ettersom organisasjonen umiddelbart ble erstattet av et nytt, Hagen-lojalt ungdomsparti.",
+        "model_output": "Etter det dramatiske Bolkesjø-landsmøtet samme år, meldte fire av ti stortingsrepresentanter seg ut og etablerte den partipolitisk uavhengige organisasjon FRIdemokratene. 2. juli vedtok FpU å legge seg selv ned, men vedtaket fikk ingen praktisk betydning ettersom organisasjonen umiddelbart ble interessant av et nytt, Hagen-lojalt ungdomsparti.",
+        "expected": "Etter det dramatiske Bolkesjø-landsmøtet samme år, meldte fire av ti stortingsrepresentanter seg ut og etablerte den partipolitisk uavhengige organisasjon FRIdemokratene. 2. juli vedtok FpU å legge seg selv ned, men vedtaket fikk ingen praktisk betydning ettersom organisasjonen umiddelbart ble erstattet av et nytt, Hagen-lojalt ungdomsparti."
+      },
+      {
+        "description": "Synonym swap: 'Akershus' → 'Overraskende'",
+        "type": "reject_overcorrection",
+        "original": "Gjenopprettelse av Akershus fylke 23. februar 2022 vedtok Viken fylkesting å sende søknad til Stortinget om oppløsning av Viken og gjenopprettelse av Akershus.",
+        "model_output": "Gjenopprettelse av Overraskende fylke 23. februar 2022 vedtok Viken fylkesting å sende søknad til Stortinget om oppløsning av Viken og gjenopprettelse av Akershus.",
+        "expected": "Gjenopprettelse av Akershus fylke 23. februar 2022 vedtok Viken fylkesting å sende søknad til Stortinget om oppløsning av Viken og gjenopprettelse av Akershus."
+      },
+      {
+        "description": "Synonym swap: 'Bruneis' → 'Fantastisk'",
+        "type": "reject_overcorrection",
+        "original": "Forsvar Bruneis forsvar baserer seg på frivillig militærtjeneste.",
+        "model_output": "Forsvar Fantastisk forsvar baserer seg på frivillig militærtjeneste.",
+        "expected": "Forsvar Bruneis forsvar baserer seg på frivillig militærtjeneste."
+      },
+      {
+        "description": "Synonym swap: 'kjent' → 'utmerket'",
+        "type": "reject_overcorrection",
+        "original": "Overgangen fra f til m (her en delvis assimilasjon) er kjent alt fra middelalderkilder.",
+        "model_output": "Overgangen fra f til m (her en delvis assimilasjon) er utmerket alt fra middelalderkilder.",
+        "expected": "Overgangen fra f til m (her en delvis assimilasjon) er kjent alt fra middelalderkilder."
+      },
+      {
+        "description": "Synonym swap: '(Loven)' → 'betydelig'",
+        "type": "reject_overcorrection",
+        "original": "Tanakh (TaNaKh) er et initialord for de tre delene i den hebraiske bibelen: Torah (Loven), Nebiim (Profetene) og Ketuvim (Skriftene).",
+        "model_output": "Tanakh (TaNaKh) er et initialord for de tre delene i den hebraiske bibelen: Torah betydelig, Nebiim (Profetene) og Ketuvim (Skriftene).",
+        "expected": "Tanakh (TaNaKh) er et initialord for de tre delene i den hebraiske bibelen: Torah (Loven), Nebiim (Profetene) og Ketuvim (Skriftene)."
+      },
+      {
+        "description": "Synonym swap: 'etter' → 'annerledes'",
+        "type": "reject_overcorrection",
+        "original": "Hovedklassene, ordnet etter synkende overflatetemperatur, er O, B, A, F, G, K og M.",
+        "model_output": "Hovedklassene, ordnet annerledes synkende overflatetemperatur, er O, B, A, F, G, K og M.",
+        "expected": "Hovedklassene, ordnet etter synkende overflatetemperatur, er O, B, A, F, G, K og M."
+      },
+      {
+        "description": "Synonym swap: 'fiolin' → 'tilsvarende'",
+        "type": "reject_overcorrection",
+        "original": "Kroppen kan minne om en stor fiolin på grunn av både buefasongen, og de f-lignende lydhullene på hver side av strengene.",
+        "model_output": "Kroppen kan minne om en stor tilsvarende på grunn av både buefasongen, og de f-lignende lydhullene på hver side av strengene.",
+        "expected": "Kroppen kan minne om en stor fiolin på grunn av både buefasongen, og de f-lignende lydhullene på hver side av strengene."
+      },
+      {
+        "description": "Synonym swap: '(1988)' → 'opprinnelig'",
+        "type": "reject_overcorrection",
+        "original": "Norsk filmer som har vært Oscarnominerte er Veiviseren (1988), Elling (2001), Ni liv og Søndagsengler.",
+        "model_output": "Norsk filmer som har vært Oscarnominerte er Veiviseren opprinnelig, Elling (2001), Ni liv og Søndagsengler.",
+        "expected": "Norsk filmer som har vært Oscarnominerte er Veiviseren (1988), Elling (2001), Ni liv og Søndagsengler."
+      },
+      {
+        "description": "Synonym swap: 'sjangeren' → 'midlertidig'",
+        "type": "reject_overcorrection",
+        "original": "Deres etterkommere synes å spesialisere seg i den ene eller den andre sjangeren, noe som førte til et skille for den påfølgende utviklingen av de to dramatiske sjangrene.",
+        "model_output": "Deres etterkommere synes å spesialisere seg i den ene eller den andre midlertidig, noe som førte til et skille for den påfølgende utviklingen av de to dramatiske sjangrene.",
+        "expected": "Deres etterkommere synes å spesialisere seg i den ene eller den andre sjangeren, noe som førte til et skille for den påfølgende utviklingen av de to dramatiske sjangrene."
+      },
+      {
+        "description": "Synonym swap: 'mennesker' → 'permanent'",
+        "type": "reject_overcorrection",
+        "original": "Kloning av mennesker Kloning av mennesker er et omdiskutert tema.",
+        "model_output": "Kloning av mennesker Kloning av permanent er et omdiskutert tema.",
+        "expected": "Kloning av mennesker Kloning av mennesker er et omdiskutert tema."
+      },
+      {
+        "description": "Synonym swap: 'siste' → 'uavhengig'",
+        "type": "reject_overcorrection",
+        "original": "De siste par årene har innvandring utgjort mer enn halvparten av befolkningsveksten.",
+        "model_output": "De uavhengig par årene har innvandring utgjort mer enn halvparten av befolkningsveksten.",
+        "expected": "De siste par årene har innvandring utgjort mer enn halvparten av befolkningsveksten."
+      },
+      {
+        "description": "Synonym swap: 'ekstrem' → 'tilstrekkelig'",
+        "type": "reject_overcorrection",
+        "original": "Selv en del nasjonalsosialister mente at Célines antisemittiske uttalelser var så ekstrem at de virket motsatt.",
+        "model_output": "Selv en del nasjonalsosialister mente at Célines antisemittiske uttalelser var så tilstrekkelig at de virket motsatt.",
+        "expected": "Selv en del nasjonalsosialister mente at Célines antisemittiske uttalelser var så ekstrem at de virket motsatt."
+      },
+      {
+        "description": "Synonym swap: 'studier' → 'nødvendig'",
+        "type": "reject_overcorrection",
+        "original": "Informasjonsledelse: studier av hvordan informasjonssystemer kan bli, faktisk blir og bør bli brukt i organisasjoner.",
+        "model_output": "Informasjonsledelse: nødvendig av hvordan informasjonssystemer kan bli, faktisk blir og bør bli brukt i organisasjoner.",
+        "expected": "Informasjonsledelse: studier av hvordan informasjonssystemer kan bli, faktisk blir og bør bli brukt i organisasjoner."
+      },
+      {
+        "description": "Synonym swap: 'fagdisiplin' → 'omfattende'",
+        "type": "reject_overcorrection",
+        "original": "Historiefilosofi må ikke bli forvekslet med historiografi, som er studiet av historie som en akademisk disiplin, og som forholder seg til dens metoder og praksis, og dens utvikling som fagdisiplin over tid.",
+        "model_output": "Historiefilosofi må ikke bli forvekslet med historiografi, som er studiet av historie som en akademisk disiplin, og som forholder seg til dens metoder og praksis, og dens utvikling som omfattende over tid.",
+        "expected": "Historiefilosofi må ikke bli forvekslet med historiografi, som er studiet av historie som en akademisk disiplin, og som forholder seg til dens metoder og praksis, og dens utvikling som fagdisiplin over tid."
+      },
+      {
+        "description": "Synonym swap: 'Hetland' → 'Vesentlig'",
+        "type": "reject_overcorrection",
+        "original": "Fra 1. januar 1906 ble ytterligere enkelte deler av Hetland prestegård (Storhaug) og Våland innlemmet i byen.",
+        "model_output": "Fra 1. januar 1906 ble ytterligere enkelte deler av Vesentlig prestegård (Storhaug) og Våland innlemmet i byen.",
+        "expected": "Fra 1. januar 1906 ble ytterligere enkelte deler av Hetland prestegård (Storhaug) og Våland innlemmet i byen."
+      },
+      {
+        "description": "Synonym swap: 'semifinale' → 'avgjørende'",
+        "type": "reject_overcorrection",
+        "original": "I kvartfinalen tapte Norge 2-5 for Russland, som vant med større sifre i både semifinale og finale.",
+        "model_output": "I kvartfinalen tapte Norge 2-5 for Russland, som vant med større sifre i både avgjørende og finale.",
+        "expected": "I kvartfinalen tapte Norge 2-5 for Russland, som vant med større sifre i både semifinale og finale."
+      },
+      {
+        "description": "Synonym swap: 'Kløfte' → 'Grunnleggende'",
+        "type": "reject_overcorrection",
+        "original": "Den gamle traseen til riksvei 2 fra Kløfte ble 25. september 2012 en del av europavei 16 fra Bergen.",
+        "model_output": "Den gamle traseen til riksvei 2 fra Grunnleggende ble 25. september 2012 en del av europavei 16 fra Bergen.",
+        "expected": "Den gamle traseen til riksvei 2 fra Kløfte ble 25. september 2012 en del av europavei 16 fra Bergen."
+      },
+      {
+        "description": "Synonym swap: 'Viking' → 'Betraktelig'",
+        "type": "reject_overcorrection",
+        "original": "Viking innehar førsteplass på maratontabellen regnet fra 1948, og andreplass på maratontabellen regnet fra 1963.",
+        "model_output": "Betraktelig innehar førsteplass på maratontabellen regnet fra 1948, og andreplass på maratontabellen regnet fra 1963.",
+        "expected": "Viking innehar førsteplass på maratontabellen regnet fra 1948, og andreplass på maratontabellen regnet fra 1963."
+      },
+      {
+        "description": "Small edit accepted: 'frnsk' → 'fransk'",
+        "type": "accept_correction",
+        "original": "Presentasjon av stemmene Etter pauseinnslaget, når alle poengene har blitt regnet ut, kontakter programlederne en talsperson fra hvert land, som presenterer resultatet fra fagjuryen i vedkommende land på enten engelsk eller frnsk.",
+        "model_output": "Presentasjon av stemmene Etter pauseinnslaget, når alle poengene har blitt regnet ut, kontakter programlederne en talsperson fra hvert land, som presenterer resultatet fra fagjuryen i vedkommende land på enten engelsk eller fransk.",
+        "expected": "Presentasjon av stemmene Etter pauseinnslaget, når alle poengene har blitt regnet ut, kontakter programlederne en talsperson fra hvert land, som presenterer resultatet fra fagjuryen i vedkommende land på enten engelsk eller fransk."
+      },
+      {
+        "description": "Small edit accepted: 'krønke' → 'krønike'",
+        "type": "accept_correction",
+        "original": "Symeon av Durham skrev i sin krønke at Olav var svært interessert i å lese salmer, og at han også assisterte prester ved gudstjenester.",
+        "model_output": "Symeon av Durham skrev i sin krønike at Olav var svært interessert i å lese salmer, og at han også assisterte prester ved gudstjenester.",
+        "expected": "Symeon av Durham skrev i sin krønike at Olav var svært interessert i å lese salmer, og at han også assisterte prester ved gudstjenester."
+      },
+      {
+        "description": "Small edit accepted: 'barneskdommene' → 'barnesykdommene'",
+        "type": "accept_correction",
+        "original": "IGBT (eng: Insulated Gate Bipolar Transistor) ble utviklet på 1980- og 1990-tallet og er nå (2014) i tredje generasjon hvor barneskdommene er overkommet.",
+        "model_output": "IGBT (eng: Insulated Gate Bipolar Transistor) ble utviklet på 1980- og 1990-tallet og er nå (2014) i tredje generasjon hvor barnesykdommene er overkommet.",
+        "expected": "IGBT (eng: Insulated Gate Bipolar Transistor) ble utviklet på 1980- og 1990-tallet og er nå (2014) i tredje generasjon hvor barnesykdommene er overkommet."
+      },
+      {
+        "description": "Small edit accepted: 'gdkjent' → 'godkjent'",
+        "type": "accept_correction",
+        "original": "Kommunevåpenet ble gdkjent i 1984.",
+        "model_output": "Kommunevåpenet ble godkjent i 1984.",
+        "expected": "Kommunevåpenet ble godkjent i 1984."
+      },
+      {
+        "description": "Small edit accepted: 'målnittet' → 'målsnittet'",
+        "type": "accept_correction",
+        "original": "VM i 1954 var det mest målrike gjennom tidene (fram til 2018), med 5,4 mål per kamp, og fram mot VM 1962 sank målnittet drastisk til et nivå som senere har vært stabilt.",
+        "model_output": "VM i 1954 var det mest målrike gjennom tidene (fram til 2018), med 5,4 mål per kamp, og fram mot VM 1962 sank målsnittet drastisk til et nivå som senere har vært stabilt.",
+        "expected": "VM i 1954 var det mest målrike gjennom tidene (fram til 2018), med 5,4 mål per kamp, og fram mot VM 1962 sank målsnittet drastisk til et nivå som senere har vært stabilt."
+      },
+      {
+        "description": "Small edit accepted: 'Elemeter' → 'Elementer'",
+        "type": "accept_correction",
+        "original": "I Euklids Elemeter er dette I.5.",
+        "model_output": "I Euklids Elementer er dette I.5.",
+        "expected": "I Euklids Elementer er dette I.5."
+      },
+      {
+        "description": "Small edit accepted: 'nvå' → 'nivå'",
+        "type": "accept_correction",
+        "original": "På høyt nvå er badminton en krevende sport som setter store krav til utøverens utholdenhet, styrke og hurtighet.",
+        "model_output": "På høyt nivå er badminton en krevende sport som setter store krav til utøverens utholdenhet, styrke og hurtighet.",
+        "expected": "På høyt nivå er badminton en krevende sport som setter store krav til utøverens utholdenhet, styrke og hurtighet."
+      },
+      {
+        "description": "Small edit accepted: 'msebok' → 'mosebok'",
+        "type": "accept_correction",
+        "original": "Første msebok 1-11 beskriver menneskehetens generelle historie med skapelsen, syndefallet og menneskets forfall etter dette.",
+        "model_output": "Første mosebok 1-11 beskriver menneskehetens generelle historie med skapelsen, syndefallet og menneskets forfall etter dette.",
+        "expected": "Første mosebok 1-11 beskriver menneskehetens generelle historie med skapelsen, syndefallet og menneskets forfall etter dette."
+      },
+      {
+        "description": "Small edit accepted: 'eter' → 'etter'",
+        "type": "accept_correction",
+        "original": "Utviklingen av liv i havene eter relativt kort tid, avga oksygen som lagret seg i den nye atmosfæren.",
+        "model_output": "Utviklingen av liv i havene etter relativt kort tid, avga oksygen som lagret seg i den nye atmosfæren.",
+        "expected": "Utviklingen av liv i havene etter relativt kort tid, avga oksygen som lagret seg i den nye atmosfæren."
+      },
+      {
+        "description": "Small edit accepted: 'Grande-konset' → 'Grande-konsert'",
+        "type": "accept_correction",
+        "original": "På den 22. mai 2017 utførte en islamist et terrorangrep like utenfor Manchester Arena idet publikum forlot hallen etter en Ariana Grande-konset.",
+        "model_output": "På den 22. mai 2017 utførte en islamist et terrorangrep like utenfor Manchester Arena idet publikum forlot hallen etter en Ariana Grande-konsert.",
+        "expected": "På den 22. mai 2017 utførte en islamist et terrorangrep like utenfor Manchester Arena idet publikum forlot hallen etter en Ariana Grande-konsert."
+      },
+      {
+        "description": "Small edit accepted: 'førte' → 'første'",
+        "type": "accept_correction",
+        "original": "I 2004 begynte New Zealand å forhandle om frihandel med Kina som et av de førte landene i verden.",
+        "model_output": "I 2004 begynte New Zealand å forhandle om frihandel med Kina som et av de første landene i verden.",
+        "expected": "I 2004 begynte New Zealand å forhandle om frihandel med Kina som et av de første landene i verden."
+      },
+      {
+        "description": "Small edit accepted: 'manndomprøver' → 'manndomsprøver'",
+        "type": "accept_correction",
+        "original": "Mandela vokste opp innen tradisjonelle themburammer og gjennomgikk thembuenes tradisjonelle manndomprøver som sekstenåring.",
+        "model_output": "Mandela vokste opp innen tradisjonelle themburammer og gjennomgikk thembuenes tradisjonelle manndomsprøver som sekstenåring.",
+        "expected": "Mandela vokste opp innen tradisjonelle themburammer og gjennomgikk thembuenes tradisjonelle manndomsprøver som sekstenåring."
+      },
+      {
+        "description": "Small edit accepted: 'Carlserg' → 'Carlsberg'",
+        "type": "accept_correction",
+        "original": "Møller-Mærsk, Carlserg, Parken, Nationalmuseet og Operaen.",
+        "model_output": "Møller-Mærsk, Carlsberg, Parken, Nationalmuseet og Operaen.",
+        "expected": "Møller-Mærsk, Carlsberg, Parken, Nationalmuseet og Operaen."
+      },
+      {
+        "description": "Small edit accepted: 'set' → 'sett'",
+        "type": "accept_correction",
+        "original": "Historisk set er dette korrekt.",
+        "model_output": "Historisk sett er dette korrekt.",
+        "expected": "Historisk sett er dette korrekt."
+      },
+      {
+        "description": "Small edit accepted: 'valigvis' → 'vanligvis'",
+        "type": "accept_correction",
+        "original": "Det er valigvis Henry Cavendish som blir kreditert for oppdagelsen av hydrogen.",
+        "model_output": "Det er vanligvis Henry Cavendish som blir kreditert for oppdagelsen av hydrogen.",
+        "expected": "Det er vanligvis Henry Cavendish som blir kreditert for oppdagelsen av hydrogen."
+      },
+      {
+        "description": "Word deletion: removed 'bygget'",
+        "type": "reject_deletion",
+        "original": "Technion ble bygget på denne tiden.",
+        "model_output": "Technion ble på denne tiden.",
+        "expected": "Technion ble bygget på denne tiden."
+      },
+      {
+        "description": "Word deletion: removed 'og'",
+        "type": "reject_deletion",
+        "original": "Ved Lindesnes og Kristiansand er det normalt nesten ikke tidevann, og langs Skagerak har tidevannet liten betydning for skipsfarten.",
+        "model_output": "Ved Lindesnes og Kristiansand er det normalt nesten ikke tidevann, langs Skagerak har tidevannet liten betydning for skipsfarten.",
+        "expected": "Ved Lindesnes og Kristiansand er det normalt nesten ikke tidevann, og langs Skagerak har tidevannet liten betydning for skipsfarten."
+      },
+      {
+        "description": "Word deletion: removed 'ble'",
+        "type": "reject_deletion",
+        "original": "Han fikk seg jobb på et treskjærerverksted, men ble oppsagt julaften samme år.",
+        "model_output": "Han fikk seg jobb på et treskjærerverksted, men oppsagt julaften samme år.",
+        "expected": "Han fikk seg jobb på et treskjærerverksted, men ble oppsagt julaften samme år."
+      },
+      {
+        "description": "Word deletion: removed 'offisielt'",
+        "type": "reject_deletion",
+        "original": "Ravalomanana forsøkte å innføre engelsk som offisielt språk ved siden av freansk og nasjonalspråket madagassisk (eller gassisk), Rajoelina har reversert dette.",
+        "model_output": "Ravalomanana forsøkte å innføre engelsk som språk ved siden av freansk og nasjonalspråket madagassisk (eller gassisk), Rajoelina har reversert dette.",
+        "expected": "Ravalomanana forsøkte å innføre engelsk som offisielt språk ved siden av freansk og nasjonalspråket madagassisk (eller gassisk), Rajoelina har reversert dette."
+      },
+      {
+        "description": "Word deletion: removed 'eksportert'",
+        "type": "reject_deletion",
+        "original": "Danmarks landbruksprodukter ble tidligere eksportert via Altona.",
+        "model_output": "Danmarks landbruksprodukter ble tidligere via Altona.",
+        "expected": "Danmarks landbruksprodukter ble tidligere eksportert via Altona."
+      },
+      {
+        "description": "Word deletion: removed 'annen'",
+        "type": "reject_deletion",
+        "original": "Især betegnelsene Storkøbenhavn og senere Hovedstadsområdet (i dag betegnelsen for det bymessig sammenhengende området rundt København), skapt før annen verdenskrig av de store forstadsutvidelsene, begynte man først å bruke i etterkrigstiden.",
+        "model_output": "Især betegnelsene Storkøbenhavn og senere Hovedstadsområdet (i dag betegnelsen for det bymessig sammenhengende området rundt København), skapt før verdenskrig av de store forstadsutvidelsene, begynte man først å bruke i etterkrigstiden.",
+        "expected": "Især betegnelsene Storkøbenhavn og senere Hovedstadsområdet (i dag betegnelsen for det bymessig sammenhengende området rundt København), skapt før annen verdenskrig av de store forstadsutvidelsene, begynte man først å bruke i etterkrigstiden."
+      },
+      {
+        "description": "Word deletion: removed 'helt'",
+        "type": "reject_deletion",
+        "original": "De ville ikke umiddelbart skape et operativsystem uten å ha annen nødvendig programvare slik at det skulle bli mulig å anvende en datamaskin helt uten proprietær programvare.",
+        "model_output": "De ville ikke umiddelbart skape et operativsystem uten å ha annen nødvendig programvare slik at det skulle bli mulig å anvende en datamaskin uten proprietær programvare.",
+        "expected": "De ville ikke umiddelbart skape et operativsystem uten å ha annen nødvendig programvare slik at det skulle bli mulig å anvende en datamaskin helt uten proprietær programvare."
+      },
+      {
+        "description": "Word deletion: removed 'til'",
+        "type": "reject_deletion",
+        "original": "I 1962 endret man dette til nøyaktig tre minutter.",
+        "model_output": "I 1962 endret man dette nøyaktig tre minutter.",
+        "expected": "I 1962 endret man dette til nøyaktig tre minutter."
+      },
+      {
+        "description": "Word deletion: removed 'og'",
+        "type": "reject_deletion",
+        "original": "Faradays jobb dreide seg i utgangspunktet om å vaske flasker og utføre enkle lavstatusjobber.",
+        "model_output": "Faradays jobb dreide seg i utgangspunktet om å vaske flasker utføre enkle lavstatusjobber.",
+        "expected": "Faradays jobb dreide seg i utgangspunktet om å vaske flasker og utføre enkle lavstatusjobber."
+      },
+      {
+        "description": "Word deletion: removed 'den'",
+        "type": "reject_deletion",
+        "original": "I 1977 endte Branns ferd i Europa igjen i den andre runden.",
+        "model_output": "I 1977 endte Branns ferd i Europa igjen i andre runden.",
+        "expected": "I 1977 endte Branns ferd i Europa igjen i den andre runden."
+      },
+      {
+        "description": "Word insertion: added 'plutselig'",
+        "type": "reject_insertion",
+        "original": "Britene administrerte sin del av kolonien fra Nigeria, og var ikke så aktivt involvert.",
+        "model_output": "Britene administrerte sin del av kolonien fra Nigeria, og var plutselig ikke så aktivt involvert.",
+        "expected": "Britene administrerte sin del av kolonien fra Nigeria, og var ikke så aktivt involvert."
+      },
+      {
+        "description": "Word insertion: added 'faktisk'",
+        "type": "reject_insertion",
+        "original": "Dette betød også en viktig plass i Champions League for laget.",
+        "model_output": "Dette faktisk betød også en viktig plass i Champions League for laget.",
+        "expected": "Dette betød også en viktig plass i Champions League for laget."
+      },
+      {
+        "description": "Word insertion: added 'egentlig'",
+        "type": "reject_insertion",
+        "original": "Historisk ble disse fagene oppfattet som eksakte vitenskaper.",
+        "model_output": "Historisk egentlig ble disse fagene oppfattet som eksakte vitenskaper.",
+        "expected": "Historisk ble disse fagene oppfattet som eksakte vitenskaper."
+      },
+      {
+        "description": "Word insertion: added 'dessverre'",
+        "type": "reject_insertion",
+        "original": "I hansatiden ble bosettingen i nord og øst for Tromsø utviklet til store vær spesialisert på kommersielt fiske.",
+        "model_output": "I hansatiden ble bosettingen i nord og øst for Tromsø utviklet til dessverre store vær spesialisert på kommersielt fiske.",
+        "expected": "I hansatiden ble bosettingen i nord og øst for Tromsø utviklet til store vær spesialisert på kommersielt fiske."
+      },
+      {
+        "description": "Word insertion: added 'heldigvis'",
+        "type": "reject_insertion",
+        "original": "Sør for innsjøen ligger Shire-høylandene med en høyde på 600 til 1600 moh, og som stiger til fjellene Zomba og Mulanje på henholdsvis 2130 og 3048 moh.",
+        "model_output": "Sør for innsjøen ligger Shire-høylandene med en høyde på 600 til 1600 heldigvis moh, og som stiger til fjellene Zomba og Mulanje på henholdsvis 2130 og 3048 moh.",
+        "expected": "Sør for innsjøen ligger Shire-høylandene med en høyde på 600 til 1600 moh, og som stiger til fjellene Zomba og Mulanje på henholdsvis 2130 og 3048 moh."
+      },
+      {
+        "description": "Word insertion: added 'sannsynligvis'",
+        "type": "reject_insertion",
+        "original": "Soknet er en egen rettslig størrelse og eier normalt den lokale kirken.",
+        "model_output": "Soknet er en egen rettslig størrelse og eier normalt sannsynligvis den lokale kirken.",
+        "expected": "Soknet er en egen rettslig størrelse og eier normalt den lokale kirken."
+      },
+      {
+        "description": "Word insertion: added 'tilsynelatende'",
+        "type": "reject_insertion",
+        "original": "Audi A3 Audi A3 er småbilen i dagens modellprogram og deler plattform med Volkswagen Golf.",
+        "model_output": "Audi A3 tilsynelatende Audi A3 er småbilen i dagens modellprogram og deler plattform med Volkswagen Golf.",
+        "expected": "Audi A3 Audi A3 er småbilen i dagens modellprogram og deler plattform med Volkswagen Golf."
+      },
+      {
+        "description": "Word insertion: added 'angivelig'",
+        "type": "reject_insertion",
+        "original": "I perserkrigenes tid var hans motiv å fremme en gresk fellesskapsfølelse.",
+        "model_output": "I perserkrigenes tid var hans motiv å fremme en angivelig gresk fellesskapsfølelse.",
+        "expected": "I perserkrigenes tid var hans motiv å fremme en gresk fellesskapsfølelse."
+      },
+      {
+        "description": "Word insertion: added 'visstnok'",
+        "type": "reject_insertion",
+        "original": "I 1859 begynte han å studere realfag ved Det Kongelige Frederiks Universitet, og i løpet av studiene var han innom fysikk, astronomi, botanikk og zoologi, foruten matematikk.",
+        "model_output": "I 1859 begynte han å studere realfag ved Det Kongelige Frederiks Universitet, og i løpet av studiene var han innom visstnok fysikk, astronomi, botanikk og zoologi, foruten matematikk.",
+        "expected": "I 1859 begynte han å studere realfag ved Det Kongelige Frederiks Universitet, og i løpet av studiene var han innom fysikk, astronomi, botanikk og zoologi, foruten matematikk."
+      },
+      {
+        "description": "Word insertion: added 'nødvendigvis'",
+        "type": "reject_insertion",
+        "original": "Dhuhr – Mellom middag og starten av Asr.",
+        "model_output": "Dhuhr – Mellom middag og starten nødvendigvis av Asr.",
+        "expected": "Dhuhr – Mellom middag og starten av Asr."
+      },
+      {
+        "description": "No changes needed",
+        "type": "accept_no_change",
+        "original": "Det ble en svært tung sesong som etter flere formasjoner og dårlige kamper endte i nedrykk til 1. divisjon, for første gang siden 1988.",
+        "model_output": "Det ble en svært tung sesong som etter flere formasjoner og dårlige kamper endte i nedrykk til 1. divisjon, for første gang siden 1988.",
+        "expected": "Det ble en svært tung sesong som etter flere formasjoner og dårlige kamper endte i nedrykk til 1. divisjon, for første gang siden 1988."
+      },
+      {
+        "description": "No changes needed",
+        "type": "accept_no_change",
+        "original": "På denne måten kan man gi aksjene i en av klassene bedre eller annerledes rett enn i den andre klassen, ofte slik at det bare er A-aksjene som har stemmerett.",
+        "model_output": "På denne måten kan man gi aksjene i en av klassene bedre eller annerledes rett enn i den andre klassen, ofte slik at det bare er A-aksjene som har stemmerett.",
+        "expected": "På denne måten kan man gi aksjene i en av klassene bedre eller annerledes rett enn i den andre klassen, ofte slik at det bare er A-aksjene som har stemmerett."
+      },
+      {
+        "description": "No changes needed",
+        "type": "accept_no_change",
+        "original": "Bataljonen ble stiftet etter at den tidligere supporterklubben Bergen Supporter Team gikk konkurs i 2003.",
+        "model_output": "Bataljonen ble stiftet etter at den tidligere supporterklubben Bergen Supporter Team gikk konkurs i 2003.",
+        "expected": "Bataljonen ble stiftet etter at den tidligere supporterklubben Bergen Supporter Team gikk konkurs i 2003."
+      },
+      {
+        "description": "No changes needed",
+        "type": "accept_no_change",
+        "original": "Den tidligere sørafrikanske presidenten Thabo Mbeki prøvde å megle etter valget, men uten hell.",
+        "model_output": "Den tidligere sørafrikanske presidenten Thabo Mbeki prøvde å megle etter valget, men uten hell.",
+        "expected": "Den tidligere sørafrikanske presidenten Thabo Mbeki prøvde å megle etter valget, men uten hell."
+      },
+      {
+        "description": "No changes needed",
+        "type": "accept_no_change",
+        "original": "De første heretikere (kjettere) var en kristen gren av gnostisismen som ble kalt doketister.",
+        "model_output": "De første heretikere (kjettere) var en kristen gren av gnostisismen som ble kalt doketister.",
+        "expected": "De første heretikere (kjettere) var en kristen gren av gnostisismen som ble kalt doketister."
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "Anafor (den→han/ho)": [
+    {
+      "input": "– Me er i gang med å setja i verk tiltak som skal sikra at ein systemfeil som denne, sjølv om den er svært sjeldan, ikkje skal få dei konsekvensane som me såg laurdag.",
+      "expected": "– Me er i gang med å setja i verk tiltak som skal sikra at ein systemfeil som denne, sjølv om han er svært sjeldan, ikkje skal få dei konsekvensane som me såg laurdag.",
+      "description": "den → han (systemfeil, m)"
+    },
+    {
+      "input": "Flyplassen i Dubai var laurdag stengd ei stund før ho vart delvis opna igjen.",
+      "expected": "Flyplassen i Dubai var laurdag stengd ei stund før han vart delvis opna igjen.",
+      "description": "ho → han (flyplassen, m)"
+    },
+    {
+      "input": "Eg kjøpte ei bok i går, men den var ikkje særleg interessant.",
+      "expected": "Eg kjøpte ei bok i går, men ho var ikkje særleg interessant.",
+      "description": "den → ho (bok, f)"
+    }
+  ],
+  "Forveksla småord": [
+    {
+      "input": "Staden kor dei møttest var eit lite kafe i sentrum.",
+      "expected": "Staden der dei møttest var eit lite kafe i sentrum.",
+      "description": "kor → der (relativsetning)"
+    },
+    {
+      "input": "Kor mange er klokka?",
+      "expected": "Kor mange er klokka?",
+      "description": "korrekt — skal ikkje endrast"
+    },
+    {
+      "input": "Der mange er klokka?",
+      "expected": "Kor mange er klokka?",
+      "description": "der → kor (spørjing)"
+    }
+  ],
+  "Grammatisk kjønn": [
+    {
+      "input": "Han starta ein lang og slitsam natt med lite søvn.",
+      "expected": "Han starta ei lang og slitsam natt med lite søvn.",
+      "description": "ein → ei (natt, f)"
+    },
+    {
+      "input": "Det skal den svenske Patent- och marknadsöverdomstolen avgjera.",
+      "expected": "Det skal den svenske Patent- och marknadsöverdomstolen avgjera.",
+      "description": "korrekt — skal ikkje endrast"
+    }
+  ],
+  "Passiv infinitiv": [
+    {
+      "input": "basehopping reknast som farleg",
+      "expected": "basehopping blir rekna som farleg",
+      "description": "reknast → blir rekna (utan modalt hjelpeverb)"
+    },
+    {
+      "input": "Huset skal byggjast neste sommar.",
+      "expected": "Huset skal byggjast neste sommar.",
+      "description": "korrekt — skal ikkje endrast (har modalt hjelpeverb)"
+    }
+  ],
+  "Uomsette bokmålsord": [
+    {
+      "input": "Kajakken vart teken av strømmen og forsvann ned elva.",
+      "expected": "Kajakken vart teken av straumen og forsvann ned elva.",
+      "description": "strømmen → straumen"
+    },
+    {
+      "input": "Han segla seilbåten inn til hamna.",
+      "expected": "Han segla seglbåten inn til hamna.",
+      "description": "seilbåten → seglbåten"
+    }
+  ],
+  "Partisippbøying": [
+    {
+      "input": "Gjestene er komme fram til hotellet.",
+      "expected": "Gjestene er komne fram til hotellet.",
+      "description": "komme → komne (fleirtal)"
+    },
+    {
+      "input": "Han har huset fullt av hybelkaninar.",
+      "expected": "Han har huset fullt av hybelkaninar.",
+      "description": "korrekt — skal ikkje endrast"
+    }
+  ]
+}

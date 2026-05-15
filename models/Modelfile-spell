@@ -1,0 +1,16 @@
+FROM ./normistral-spell-q4_k_m.gguf
+TEMPLATE """{{ if .System }}### Instruction:
+{{ .System }}
+{{ end }}
+### Input:
+{{ .Prompt }}
+### Response:
+"""
+PARAMETER temperature 0.0
+PARAMETER top_k 40
+PARAMETER top_p 0.9
+PARAMETER num_ctx 4096
+PARAMETER repeat_penalty 1
+PARAMETER stop "### Input"
+PARAMETER stop "### Response"
+SYSTEM """Rett stavefeil i denne bokmålsteksten:"""
